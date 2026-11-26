@@ -7,7 +7,7 @@
   "url": "https://hpl-winter-league.kreezee-sports.com",
   "platform": "Kreezee"
  },
- "fetchedAt": "2026-11-16T16:10:01.928Z",
+ "fetchedAt": "2026-11-26T18:34:20.056Z",
  "detail": "scores-only",
  "teams": [
   {
@@ -23,6 +23,11 @@
     {
      "name": "Saihaj Thukral",
      "number": "9",
+     "goalie": false
+    },
+    {
+     "name": "Richard Wang",
+     "number": "10",
      "goalie": false
     },
     {
@@ -56,6 +61,11 @@
      "goalie": false
     },
     {
+     "name": "Chase Moniz",
+     "number": "24",
+     "goalie": false
+    },
+    {
      "name": "Renzo Pannu",
      "number": "27",
      "goalie": false
@@ -78,16 +88,6 @@
     {
      "name": "Theodore Mullen",
      "number": "98",
-     "goalie": false
-    },
-    {
-     "name": "Chase Moniz",
-     "number": null,
-     "goalie": false
-    },
-    {
-     "name": "Richard Wang",
-     "number": null,
      "goalie": false
     }
    ],
@@ -798,9 +798,9 @@
    "rink": "Delta Planet Ice · Canadian Rink",
    "home": "hpl:148550",
    "away": "hpl:148551",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 1,
+   "awayScore": 7,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744589"
   },
   {
@@ -809,9 +809,9 @@
    "rink": "Coquitlam Planet Ice · Rink 4",
    "home": "hpl:148548",
    "away": "hpl:148553",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 6,
+   "awayScore": 0,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744588"
   },
   {
@@ -820,9 +820,9 @@
    "rink": "Delta Planet Ice · Canadian Rink",
    "home": "hpl:148549",
    "away": "hpl:148552",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 3,
+   "awayScore": 7,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744590"
   },
   {
@@ -831,9 +831,9 @@
    "rink": "Delta Planet Ice · Canadian Rink",
    "home": "hpl:148548",
    "away": "hpl:148549",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 7,
+   "awayScore": 1,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744593"
   },
   {
@@ -842,9 +842,9 @@
    "rink": "Coquitlam Planet Ice · Rink 4",
    "home": "hpl:148552",
    "away": "hpl:148551",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 7,
+   "awayScore": 8,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744591"
   },
   {
@@ -853,9 +853,9 @@
    "rink": "Delta Planet Ice · Canadian Rink",
    "home": "hpl:148550",
    "away": "hpl:148553",
-   "final": false,
-   "homeScore": null,
-   "awayScore": null,
+   "final": true,
+   "homeScore": 8,
+   "awayScore": 2,
    "url": "https://hpl-winter-league.kreezee-sports.com/scores/game-744592"
   },
   {
