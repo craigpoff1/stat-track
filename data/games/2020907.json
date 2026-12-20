@@ -1,0 +1,323 @@
+{
+ "id": "2020907",
+ "dateText": "Saturday, December 19, 2026 @ 12:00 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "MOB Hockey",
+  "teamId": "402388",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/20299e0a-3462-42fa-97f9-a52c826508c8_MOB Hockey.png",
+  "score": 5
+ },
+ "away": {
+  "name": "Spartan Hockey Academy",
+  "teamId": "402391",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/90f85aab-1980-4034-adc8-0f06d76702a3_Spartan Hockey Academy.png",
+  "score": 3
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 2,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 2,
+   "away": 1
+  },
+  {
+   "label": "3",
+   "home": 1,
+   "away": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "13:52",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "12:17",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "11:32",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "08:00",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "07:04",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Charging - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "05:46",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "05:05",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "04:11",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "00:43",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "13:00",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "12:47",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "10:40",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "03:33",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "00:33",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "14:48",
+   "side": "away",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "03:16",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "00:10",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "Empty Net Goal"
+   ]
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    },
+    "assists": [
+     {
+      "playerId": "5061887",
+      "number": "19",
+      "name": "Irus Rorke"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "only goal left"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 13,
+    "scorer": {
+     "playerId": "5060863",
+     "number": "11",
+     "name": "Sterling Fyten"
+    },
+    "assists": [
+     {
+      "playerId": "5061479",
+      "number": "71",
+      "name": "Niko Doenz"
+     },
+     {
+      "playerId": "5060903",
+      "number": "68",
+      "name": "Fischer Lewko"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061252",
+     "number": "96",
+     "name": "Hank Heal"
+    },
+    "assists": [
+     {
+      "playerId": "5061479",
+      "number": "71",
+      "name": "Niko Doenz"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5061891",
+     "number": "71",
+     "name": "Zane Janvier"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
+ "start": "2026-12-19T12:00:00",
+ "gameNumber": 1135,
+ "fetchedAt": "2026-12-20T01:14:13.036Z"
+}

@@ -169,7 +169,40 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5060785",
+     "number": "88",
+     "name": "Kaleb Chartrand"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062860",
+     "number": "59",
+     "name": "Kobe Voyer"
+    },
+    "assists": [
+     {
+      "playerId": "5061822",
+      "number": "45",
+      "name": "Manakveer Grewal"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-13T17:45:00",
  "gameNumber": 693,
- "fetchedAt": "2026-11-16T15:58:36.576Z"
+ "fetchedAt": "2026-12-20T01:13:26.476Z"
 }

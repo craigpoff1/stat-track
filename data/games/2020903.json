@@ -1,0 +1,342 @@
+{
+ "id": "2020903",
+ "dateText": "Saturday, December 19, 2026 @ 10:30 a.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "Rebels Hockey Academy",
+  "teamId": "402389",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/e4190762-7ba9-4471-81f8-e1bd679cd552_Rebels Hockey Academy.png",
+  "score": 6
+ },
+ "away": {
+  "name": "HC Calgary Bandits",
+  "teamId": "402385",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/388dc9f4-4c10-4318-91bf-cbcf3d9492c3_HC Calgary Bandits.png",
+  "score": 4
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 0
+  },
+  {
+   "label": "2",
+   "home": 2,
+   "away": 2
+  },
+  {
+   "label": "3",
+   "home": 4,
+   "away": 2
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "01:03",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "00:32",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "14:22",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "11:43",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "07:33",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "05:30",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:08",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "12:41",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "12:19",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "11:21",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "10:49",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "10:22",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "10:10",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "10:10",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "09:53",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "07:48",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "06:41",
+   "side": "away",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "03:14",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "00:52",
+   "side": "home",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 7,
+   "away": 4
+  },
+  {
+   "label": "2",
+   "home": 5,
+   "away": 5
+  },
+  {
+   "label": "3",
+   "home": 10,
+   "away": 4
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062058",
+     "number": "10",
+     "name": "Wyatt Hamilton"
+    },
+    "assists": [
+     {
+      "playerId": "5062318",
+      "number": "61",
+      "name": "Prym Rozwadowski"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5060990",
+     "number": "29",
+     "name": "Nash Bauer"
+    },
+    "assists": [
+     {
+      "playerId": "5061992",
+      "number": "27",
+      "name": "Weston McLaughlin"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5062967",
+     "number": "13",
+     "name": "Bowen Neurauter"
+    },
+    "assists": [],
+    "basis": "only goal left"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 18,
+    "scorer": {
+     "playerId": "5060990",
+     "number": "29",
+     "name": "Nash Bauer"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-12-19T10:30:00",
+ "gameNumber": 1131,
+ "fetchedAt": "2026-12-20T01:14:11.014Z"
+}

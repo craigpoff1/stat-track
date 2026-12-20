@@ -1,0 +1,393 @@
+{
+ "id": "2020887",
+ "dateText": "Friday, December 18, 2026 @ 7:00 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "HC Calgary Bandits",
+  "teamId": "402385",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/388dc9f4-4c10-4318-91bf-cbcf3d9492c3_HC Calgary Bandits.png",
+  "score": 2
+ },
+ "away": {
+  "name": "MOB Hockey",
+  "teamId": "402388",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/20299e0a-3462-42fa-97f9-a52c826508c8_MOB Hockey.png",
+  "score": 9
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 2
+  },
+  {
+   "label": "2",
+   "home": 1,
+   "away": 3
+  },
+  {
+   "label": "3",
+   "home": 1,
+   "away": 4
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "62:25",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "60:09",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "60:09",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "13:09",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:50",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "04:36",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "12:32",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "11:18",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "09:19",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:16",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "07:20",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:57",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "03:25",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "02:45",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 5,
+   "infraction": "Charging - Match (5 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:21",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "07:53",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "06:34",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "06:18",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "05:06",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "03:15",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "03:08",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 10
+  },
+  {
+   "label": "2",
+   "home": 2,
+   "away": 15
+  },
+  {
+   "label": "3",
+   "home": 5,
+   "away": 13
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061887",
+     "number": "19",
+     "name": "Irus Rorke"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061887",
+     "number": "19",
+     "name": "Irus Rorke"
+    },
+    "assists": [
+     {
+      "playerId": "5061452",
+      "number": "92",
+      "name": "Hayes Ward"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061822",
+     "number": "45",
+     "name": "Manakveer Grewal"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061497",
+     "number": "9",
+     "name": "Hayes Leinberger"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5062647",
+     "number": "21",
+     "name": "Carson Snooks"
+    },
+    "assists": [
+     {
+      "playerId": "5061887",
+      "number": "19",
+      "name": "Irus Rorke"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061893",
+     "number": "98",
+     "name": "Dawson Moore"
+    }
+   },
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-12-18T19:00:00",
+ "gameNumber": 1115,
+ "fetchedAt": "2026-12-20T01:14:07.893Z"
+}

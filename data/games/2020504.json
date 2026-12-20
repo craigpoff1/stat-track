@@ -131,7 +131,54 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-20T16:00:00",
  "gameNumber": 732,
- "fetchedAt": "2026-11-26T18:34:09.282Z"
+ "fetchedAt": "2026-12-20T01:13:42.604Z"
 }

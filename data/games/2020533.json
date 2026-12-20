@@ -269,7 +269,85 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062441",
+     "number": "96",
+     "name": "Caden Conway"
+    },
+    "assists": [
+     {
+      "playerId": "5060622",
+      "number": "98",
+      "name": "Colten Gauer"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5060655",
+     "number": "19",
+     "name": "Sawyer Carlson"
+    },
+    "assists": [],
+    "basis": "only goal left"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5061992",
+     "number": "27",
+     "name": "Weston McLaughlin"
+    },
+    "assists": [
+     {
+      "playerId": "5062807",
+      "number": "66",
+      "name": "Rayland Gordon"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 17,
+    "scorer": {
+     "playerId": "5061992",
+     "number": "27",
+     "name": "Weston McLaughlin"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    }
+   },
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062967",
+     "number": "13",
+     "name": "Bowen Neurauter"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-21T08:00:00",
  "gameNumber": 761,
- "fetchedAt": "2026-11-26T18:34:10.235Z"
+ "fetchedAt": "2026-12-20T01:13:43.581Z"
 }

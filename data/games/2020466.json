@@ -151,7 +151,105 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061893",
+     "number": "98",
+     "name": "Dawson Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5061497",
+     "number": "9",
+     "name": "Hayes Leinberger"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5061497",
+     "number": "9",
+     "name": "Hayes Leinberger"
+    },
+    "assists": [
+     {
+      "playerId": "5062433",
+      "number": "17",
+      "name": "Grayson Taylor"
+     },
+     {
+      "playerId": "5062637",
+      "number": "29",
+      "name": "Chase Myers"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061462",
+     "number": "88",
+     "name": "Kanon Durdle"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-13T18:30:00",
  "gameNumber": 694,
- "fetchedAt": "2026-11-16T15:58:37.518Z"
+ "fetchedAt": "2026-12-20T01:13:27.484Z"
 }

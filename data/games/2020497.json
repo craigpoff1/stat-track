@@ -229,7 +229,133 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061196",
+     "number": "11",
+     "name": "Bodie Patterson"
+    },
+    "assists": [
+     {
+      "playerId": "5060783",
+      "number": "71",
+      "name": "Cohen Waltho"
+     },
+     {
+      "playerId": "5062646",
+      "number": "18",
+      "name": "Isaac Pannekoek"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061597",
+     "number": "8",
+     "name": "Rylan Geeraert"
+    },
+    "assists": [
+     {
+      "playerId": "5060840",
+      "number": "98",
+      "name": "Mason MacDonald"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [
+     {
+      "playerId": "5062968",
+      "number": "67",
+      "name": "Reid Whiteway"
+     },
+     {
+      "playerId": "5062967",
+      "number": "13",
+      "name": "Bowen Neurauter"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061968",
+     "number": "17",
+     "name": "Denver Gagnon"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5060783",
+     "number": "71",
+     "name": "Cohen Waltho"
+    },
+    "assists": [
+     {
+      "playerId": "5060496",
+      "number": "13",
+      "name": "Walker Snell"
+     },
+     {
+      "playerId": "5061196",
+      "number": "11",
+      "name": "Bodie Patterson"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061499",
+     "number": "20",
+     "name": "Finnley Nitchie"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-20T13:15:00",
  "gameNumber": 725,
- "fetchedAt": "2026-11-26T18:34:08.330Z"
+ "fetchedAt": "2026-12-20T01:13:41.654Z"
 }

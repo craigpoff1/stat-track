@@ -811,9 +811,9 @@
   "location": "Mundare Arena",
   "home": "Saints Pro Hockey Academy",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 0,
+  "awayScore": 12
  },
  {
   "id": "2020638",
@@ -823,9 +823,9 @@
   "location": "Mundare Arena",
   "home": "Stars Hockey Academy",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 1
  },
  {
   "id": "2020642",
@@ -835,9 +835,9 @@
   "location": "Mundare Arena",
   "home": "HC Calgary Bandits",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 1
  },
  {
   "id": "2020646",
@@ -847,9 +847,9 @@
   "location": "Mundare Arena",
   "home": "Stars Hockey Academy",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 5
  },
  {
   "id": "2020653",
@@ -859,9 +859,9 @@
   "location": "Mundare Arena",
   "home": "Saints Pro Hockey Academy",
   "away": "HC Calgary Bandits",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 0
  },
  {
   "id": "2020662",
@@ -871,9 +871,9 @@
   "location": "Mundare Arena",
   "home": "Capital City Knights",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 9
  },
  {
   "id": "2020665",
@@ -883,9 +883,9 @@
   "location": "Mundare Arena",
   "home": "Riggers Hockey Academy",
   "away": "HC Calgary Bandits",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 12,
+  "awayScore": 2
  },
  {
   "id": "2020669",
@@ -895,9 +895,9 @@
   "location": "Mundare Arena",
   "home": "MOB Hockey",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 1
  },
  {
   "id": "2020673",
@@ -907,9 +907,9 @@
   "location": "Mundare Arena",
   "home": "HC Calgary Bandits",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 0,
+  "awayScore": 8
  },
  {
   "id": "2020681",
@@ -919,9 +919,9 @@
   "location": "Mundare Arena",
   "home": "Riggers Hockey Academy",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 2
  },
  {
   "id": "2020684",
@@ -931,21 +931,21 @@
   "location": "Mundare Arena",
   "home": "Capital City Knights",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 5
  },
  {
   "id": "2020763",
   "gameNumber": 991,
   "start": "2026-12-06T15:00:00",
   "end": "2026-12-06T16:15:00",
-  "location": "Great Plains Arena 1",
+  "location": "Great Plains Arena 2",
   "home": "Spartan Hockey Academy",
   "away": "Calgary Crusaders",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 5
  },
  {
   "id": "2020766",
@@ -955,9 +955,9 @@
   "location": "Silent Ice Center - Hatch Co. Arena",
   "home": "Riggers Hockey Academy",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 13,
+  "awayScore": 1
  },
  {
   "id": "2020479",
@@ -967,9 +967,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Capital City Knights",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 11
  },
  {
   "id": "2020859",
@@ -979,9 +979,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Calgary Crusaders",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 4
  },
  {
   "id": "2020870",
@@ -991,9 +991,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Young Kings Hockey",
   "away": "Calgary Crusaders",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 7
  },
  {
   "id": "2020873",
@@ -1003,9 +1003,9 @@
   "location": "Mundare Arena",
   "home": "Spartan Hockey Academy",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 4
  },
  {
   "id": "2020879",
@@ -1015,9 +1015,9 @@
   "location": "Mundare Arena",
   "home": "Saints Pro Hockey Academy",
   "away": "Rebels Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 4
  },
  {
   "id": "2020887",
@@ -1027,9 +1027,9 @@
   "location": "Mundare Arena",
   "home": "HC Calgary Bandits",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 9
  },
  {
   "id": "2020895",
@@ -1039,9 +1039,9 @@
   "location": "Mundare Arena",
   "home": "Saints Pro Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 0,
+  "awayScore": 10
  },
  {
   "id": "2020902",
@@ -1051,9 +1051,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Young Kings Hockey",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 3
  },
  {
   "id": "2020903",
@@ -1063,9 +1063,9 @@
   "location": "Mundare Arena",
   "home": "Rebels Hockey Academy",
   "away": "HC Calgary Bandits",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 4
  },
  {
   "id": "2020906",
@@ -1075,9 +1075,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Riggers Hockey Academy",
   "away": "Calgary Crusaders",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 5
  },
  {
   "id": "2020907",
@@ -1087,9 +1087,9 @@
   "location": "Mundare Arena",
   "home": "MOB Hockey",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 3
  },
  {
   "id": "2020913",
@@ -1111,9 +1111,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Stars Hockey Academy",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 4
  },
  {
   "id": "2020925",
@@ -1123,9 +1123,9 @@
   "location": "Mundare Arena",
   "home": "MOB Hockey",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 2
  },
  {
   "id": "2020930",
@@ -1135,9 +1135,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Calgary Crusaders",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 0
  },
  {
   "id": "2020932",

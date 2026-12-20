@@ -189,7 +189,107 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062509",
+     "number": "8",
+     "name": "Brooks Bohner"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5060683",
+     "number": "7",
+     "name": "Charles Rendle"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061801",
+     "number": "21",
+     "name": "True Peters"
+    },
+    "assists": [
+     {
+      "playerId": "5061964",
+      "number": "87",
+      "name": "Colin Fuller"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5061199",
+     "number": "11",
+     "name": "Elias Poffenroth"
+    },
+    "assists": [
+     {
+      "playerId": "5060833",
+      "number": "27",
+      "name": "Indie Dube"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5061801",
+     "number": "21",
+     "name": "True Peters"
+    },
+    "assists": [
+     {
+      "playerId": "5062565",
+      "number": "66",
+      "name": "Tucker Dorran"
+     },
+     {
+      "playerId": "5061199",
+      "number": "11",
+      "name": "Elias Poffenroth"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5060683",
+     "number": "7",
+     "name": "Charles Rendle"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061801",
+     "number": "21",
+     "name": "True Peters"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-13T14:45:00",
  "gameNumber": 689,
- "fetchedAt": "2026-11-16T15:58:34.708Z"
+ "fetchedAt": "2026-12-20T01:13:24.337Z"
 }

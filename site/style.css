@@ -551,3 +551,7 @@ div.ld{cursor:default}
 /* ---------- "player stats frozen" notes (HSL stopped publishing names, Nov 2026) ---------- */
 .note.frozen{color:var(--ink2);border-left:3px solid var(--us);background:rgba(245,183,46,.06);padding:10px 14px;margin:0}
 .panel .note.frozen{margin:0 16px 14px}
+
+/* ---------- inferred stats (from league recaps): always visibly different from official ---------- */
+.inf{color:#8DB8FF;font-style:italic}
+.chip.infc{border-color:#8DB8FF;color:#8DB8FF;border-style:dashed}

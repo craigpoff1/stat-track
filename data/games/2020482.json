@@ -225,7 +225,122 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5060683",
+     "number": "7",
+     "name": "Charles Rendle"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061548",
+     "number": "20",
+     "name": "Colson Smith"
+    },
+    "assists": [
+     {
+      "playerId": "5062509",
+      "number": "8",
+      "name": "Brooks Bohner"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061199",
+     "number": "11",
+     "name": "Elias Poffenroth"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061634",
+     "number": "8",
+     "name": "Owen Faith"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5061548",
+     "number": "20",
+     "name": "Colson Smith"
+    },
+    "assists": [
+     {
+      "playerId": "5062508",
+      "number": "88",
+      "name": "Drake Gemmill"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5061405",
+     "number": "37",
+     "name": "Mason Odland"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061193",
+     "number": "19",
+     "name": "Nate Walsh"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5062565",
+     "number": "66",
+     "name": "Tucker Dorran"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5061792",
+     "number": "13",
+     "name": "Noah Tsoulamanis"
+    },
+    "assists": [
+     {
+      "playerId": "5062492",
+      "number": "86",
+      "name": "Brock Rumsey"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-14T16:15:00",
  "gameNumber": 710,
- "fetchedAt": "2026-11-16T15:58:43.198Z"
+ "fetchedAt": "2026-12-20T01:13:33.605Z"
 }

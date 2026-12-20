@@ -1,0 +1,235 @@
+{
+ "id": "2020662",
+ "dateText": "Saturday, November 28, 2026 @ 3:30 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "Capital City Knights",
+  "teamId": "402386",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/c439e010-e73d-46da-bbd4-3cb9a8d15405_Capital City Knights.jpg",
+  "score": 1
+ },
+ "away": {
+  "name": "MOB Hockey",
+  "teamId": "402388",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/20299e0a-3462-42fa-97f9-a52c826508c8_MOB Hockey.png",
+  "score": 9
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 2
+  },
+  {
+   "label": "2",
+   "home": 0,
+   "away": 4
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 3
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "14:30",
+   "side": "home",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "11:22",
+   "side": "away",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Holding - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "06:36",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "05:51",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "14:50",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "13:30",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "11:54",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "00:04",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "14:08",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:52",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:24",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 5,
+   "away": 12
+  },
+  {
+   "label": "2",
+   "home": 5,
+   "away": 13
+  },
+  {
+   "label": "3",
+   "home": 3,
+   "away": 13
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061619",
+     "number": "17",
+     "name": "Lauren Sawatzky"
+    },
+    "assists": [
+     {
+      "playerId": "5060465",
+      "number": "88",
+      "name": "Kashton Fedun"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061891",
+     "number": "71",
+     "name": "Zane Janvier"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    }
+   },
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-11-28T15:30:00",
+ "gameNumber": 890,
+ "fetchedAt": "2026-12-20T01:13:54.624Z"
+}

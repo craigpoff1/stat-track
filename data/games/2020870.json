@@ -1,0 +1,248 @@
+{
+ "id": "2020870",
+ "dateText": "Friday, December 18, 2026 @ 2:00 p.m.",
+ "rink": "East Calgary Twin Arena Blue",
+ "status": "Final",
+ "home": {
+  "name": "Young Kings Hockey",
+  "teamId": "402392",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/4e595bc0-9a33-4549-83e4-cfb247d8ff45_Young Kings Hockey.png",
+  "score": 1
+ },
+ "away": {
+  "name": "Calgary Crusaders",
+  "teamId": "402387",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/7c6c2a27-5023-4ba3-92d6-57e3541fbeaa_Calgary Crusaders.png",
+  "score": 7
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 2
+  },
+  {
+   "label": "2",
+   "home": 1,
+   "away": 2
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 3
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:09",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "06:24",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "13:27",
+   "side": "home",
+   "team": "Young Kings Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "07:52",
+   "side": "home",
+   "team": "Young Kings Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "07:39",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "02:54",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "14:28",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "10:56",
+   "side": "home",
+   "team": "Young Kings Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:04",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "04:07",
+   "side": "away",
+   "team": "Calgary Crusaders",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061196",
+     "number": "11",
+     "name": "Bodie Patterson"
+    },
+    "assists": [
+     {
+      "playerId": "5061597",
+      "number": "8",
+      "name": "Rylan Geeraert"
+     }
+    ],
+    "basis": "game-winner"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062441",
+     "number": "96",
+     "name": "Caden Conway"
+    },
+    "assists": [
+     {
+      "playerId": "5061431",
+      "number": "71",
+      "name": "Bostin Murray"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5060496",
+     "number": "13",
+     "name": "Walker Snell"
+    },
+    "assists": [],
+    "basis": "interval"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5061499",
+     "number": "20",
+     "name": "Finnley Nitchie"
+    },
+    "assists": [
+     {
+      "playerId": "5061611",
+      "number": "34",
+      "name": "Owen Brito"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061597",
+     "number": "8",
+     "name": "Rylan Geeraert"
+    },
+    "assists": [
+     {
+      "playerId": "5062662",
+      "number": "89",
+      "name": "Ladd Periard"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062662",
+     "number": "89",
+     "name": "Ladd Periard"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
+ "start": "2026-12-18T14:00:00",
+ "gameNumber": 1098,
+ "fetchedAt": "2026-12-20T01:14:04.757Z"
+}

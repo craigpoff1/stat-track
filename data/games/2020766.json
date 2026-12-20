@@ -1,0 +1,350 @@
+{
+ "id": "2020766",
+ "dateText": "Wednesday, December 9, 2026 @ 4:30 p.m.",
+ "rink": "Silent Ice Center - Hatch Co. Arena",
+ "status": "Final",
+ "home": {
+  "name": "Riggers Hockey Academy",
+  "teamId": "402390",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/b5fda34c-1619-4945-9848-0c7306bd5f27_Riggers Hockey Academy.png",
+  "score": 13
+ },
+ "away": {
+  "name": "Capital City Knights",
+  "teamId": "402386",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/c439e010-e73d-46da-bbd4-3cb9a8d15405_Capital City Knights.jpg",
+  "score": 1
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 0
+  },
+  {
+   "label": "2",
+   "home": 8,
+   "away": 1
+  },
+  {
+   "label": "3",
+   "home": 4,
+   "away": 0
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "09:00",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "03:35",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "14:40",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "14:24",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "13:06",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "09:38",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:13",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "06:26",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "05:56",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "SHG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "05:00",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "SHG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "04:07",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:04",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "12:37",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:54",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "06:21",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "03:59",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "02:14",
+   "side": "home",
+   "team": "Riggers Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 14,
+   "away": 3
+  },
+  {
+   "label": "2",
+   "home": 17,
+   "away": 3
+  },
+  {
+   "label": "3",
+   "home": 16,
+   "away": 6
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061429",
+     "number": "98",
+     "name": "Cabot Doucet"
+    },
+    "assists": [
+     {
+      "playerId": "5060629",
+      "number": "29",
+      "name": "Oliver Rook"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5060614",
+     "number": "71",
+     "name": "Owen Yuskow"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5060460",
+     "number": "91",
+     "name": "Noah Kaiser"
+    },
+    "assists": [],
+    "basis": "interval"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5061958",
+     "number": "98",
+     "name": "Kaden Walker"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 13,
+    "scorer": {
+     "playerId": "5061434",
+     "number": "13",
+     "name": "Kash Bala"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5061434",
+     "number": "13",
+     "name": "Kash Bala"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5061429",
+     "number": "98",
+     "name": "Cabot Doucet"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5060614",
+     "number": "71",
+     "name": "Owen Yuskow"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061434",
+     "number": "13",
+     "name": "Kash Bala"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5060629",
+     "number": "29",
+     "name": "Oliver Rook"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-12-09T16:30:00",
+ "gameNumber": 994,
+ "fetchedAt": "2026-12-20T01:14:01.766Z"
+}

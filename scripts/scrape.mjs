@@ -6,6 +6,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config, scheduleIcsUrl, gameUrl } from './config.mjs';
 import { parseSchedule, parseGame, dropsPlayerDetail } from './parse.mjs';
+import { inferFromPage } from './recap.mjs';
 
 const DATA = path.resolve(config.dataDir); // per division (DIVISION=<slug>, see config.mjs)
 const GAMES = path.join(DATA, 'games');
@@ -41,9 +42,11 @@ await fs.mkdir(GAMES, { recursive: true });
 // Team name -> id from the sheets we already have. HSL pages stopped carrying player links (the only
 // place team ids appeared) in Nov 2026, so team-only pages are matched to a team by its exact name.
 const teamIdByName = {};
+const rosters = {}; // teamId -> Map(playerId -> { playerId, name, number }), from the same sheets
 for (const f of await fs.readdir(GAMES)) {
   const g = f.endsWith('.json') ? await readJson(path.join(GAMES, f)) : null;
   for (const s of ['home', 'away']) if (g?.[s]?.name && g[s].teamId && !String(g[s].teamId).startsWith('n:')) teamIdByName[g[s].name] = g[s].teamId;
+  for (const r of [...(g?.skaters || []), ...(g?.goalies || [])]) if (r.playerId && r.teamId) (rosters[r.teamId] ??= new Map()).set(r.playerId, { playerId: r.playerId, name: r.name, number: r.number });
 }
 
 const schedule = parseSchedule(await get(scheduleIcsUrl()), config.divisionName);
@@ -62,10 +65,12 @@ for (const g of schedule.filter((g) => g.final)) {
     && (!have?.fetchedAt || Date.now() - Date.parse(have.fetchedAt) > RECENT_REFETCH_HOURS * 36e5);
   const stale = !have
     || have.home.score !== g.homeScore || have.away.score !== g.awayScore
-    || recentAndDue;
+    || recentAndDue
+    || (config.primary && have.teamOnly && !have.inferred); // saved before recaps were read
   if (!refetchAll && !stale) continue;
   try {
-    const game = parseGame(await get(gameUrl(g.id)), g.id, { ...config, teamIdByName });
+    const html = await get(gameUrl(g.id));
+    const game = parseGame(html, g.id, { ...config, teamIdByName });
     // The page must be the game the calendar says it is (teams matched by exact name).
     if (game.home.name !== g.home || game.away.name !== g.away) throw new Error(`page shows ${game.home.name} vs ${game.away.name}, calendar says ${g.home} vs ${g.away}`);
     // A page that isn't the team-only format must still have a box score (catches partial strips).
@@ -84,12 +89,15 @@ for (const g of schedule.filter((g) => g.final)) {
       await sleep(DELAY_MS);
       continue;
     }
+    // Only games the league no longer publishes player stats for. Official sheets are never touched.
+    if (config.primary && game.teamOnly) game.inferred = inferFromPage(html, game, rosters, have);
     game.start = g.start;
     game.gameNumber = g.gameNumber;
     game.fetchedAt = new Date().toISOString();
     await fs.writeFile(file, JSON.stringify(game, null, 1));
     delete failures[g.id];
     fetched++;
+    if (game.inferred) console.log(`  ${g.id} recap: ${game.inferred.goals.length + game.inferred.untimed.length} of ${game.home.score + game.away.score} goals credited${game.inferred.rejected ? ` (${game.inferred.rejected})` : ''}`);
     const w = game.warnings.length ? `  ⚠ ${game.warnings.join('; ')}` : '';
     console.log(`  ${g.id} ${game.home.name} ${game.home.score}-${game.away.score} ${game.away.name}${w}`);
   } catch (err) {

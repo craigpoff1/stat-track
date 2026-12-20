@@ -197,7 +197,76 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [
+     {
+      "playerId": "5061891",
+      "number": "71",
+      "name": "Zane Janvier"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5060616",
+     "number": "19",
+     "name": "Logan Rumley"
+    },
+    "assists": [
+     {
+      "playerId": "5061438",
+      "number": "82",
+      "name": "Avery Sahnan"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5060616",
+     "number": "19",
+     "name": "Logan Rumley"
+    },
+    "assists": [],
+    "basis": "game-winner"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5060625",
+     "number": "17",
+     "name": "Kasen Leard"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5060614",
+     "number": "71",
+     "name": "Owen Yuskow"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-13T13:00:00",
  "gameNumber": 712,
- "fetchedAt": "2026-11-16T15:58:33.766Z"
+ "fetchedAt": "2026-12-20T01:13:23.224Z"
 }

@@ -79,6 +79,12 @@ overview; this file is the working knowledge: conventions, decisions, and traps.
 - Team-level and individual PIM/goalie stats shown (site is password-gated).
 - Goalie validation rules: GA must equal opponent score; shots ±25%/3 of shots table; blank minutes
   for a lone goalie = full game; minutes over game length count as entered (flagged); under = excluded.
+- **Player stats have two periods** (owner, 2026-12-19): *confident* = official box scores (through Oct 18), *inferred* =
+  goals/assists read from the league's recaps, **only** for games after box scores stopped (2019 Major only). "Directional" is fine.
+  `scripts/recap.mjs` credits a claim only if the player is on that team's saved roster and the goal exists in the timeline on that
+  side; recaps whose score doesn't match are rejected (2020471 describes another game). Measured against official sheets: 93% of
+  credited goals right on 2019 (tuned on it), 96% on 2018 Major (held out), covering ~72-74% of goals. Saved as `game.inferred`, built
+  into `player.inferred` and `meta.playerStatPeriods`. Never add it to official totals. No PIM or goalie stats: recaps name too few.
 - Rolling windows are "last 4 games" (≈ one showcase weekend). Standings keep "L5".
 - **HSL stopped publishing player names (mid-Nov 2026)**, old pages included (hslstats.com scraped the same source and froze too). Game pages keep scores + shots by period and a goal/penalty timeline (goals untitled, penalties "Bench Penalty"). `parseGame(..., { teamIdByName })` parses these as **team-only** games (`teamOnly: true`): team ids by exact name from saved games, no player ever credited, strict (timeline must add up, named cards = layout change → throw). `dropsPlayerDetail()` keeps saved box scores per side; never weaken it (`--all` would otherwise wipe Sept–Oct player stats). Player stats frozen at `meta.playerStatsThrough` (Oct 18) with a site note. Scheduled pulls removed 2026-11-16; run manually or `/update`.
 - Tournaments: owner names events; "Include tournament games" toggle **off by default everywhere**,

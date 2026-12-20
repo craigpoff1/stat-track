@@ -1,0 +1,312 @@
+{
+ "id": "2020636",
+ "dateText": "Friday, November 27, 2026 @ 3:00 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "Saints Pro Hockey Academy",
+  "teamId": "402383",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/4a596d15-bb5b-4be5-970f-3b1d406dfe79_Saints Pro Hockey Academy.png",
+  "score": 0
+ },
+ "away": {
+  "name": "MOB Hockey",
+  "teamId": "402388",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/20299e0a-3462-42fa-97f9-a52c826508c8_MOB Hockey.png",
+  "score": 12
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 6
+  },
+  {
+   "label": "2",
+   "home": 0,
+   "away": 4
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 2
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "14:35",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "13:05",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:12",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:02",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:01",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "08:16",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "05:50",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "13:40",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "12:35",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:30",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "06:40",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "15:00",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "12:20",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:45",
+   "side": "away",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 12
+  },
+  {
+   "label": "2",
+   "home": 1,
+   "away": 11
+  },
+  {
+   "label": "3",
+   "home": 1,
+   "away": 10
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061887",
+     "number": "19",
+     "name": "Irus Rorke"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5062647",
+     "number": "21",
+     "name": "Carson Snooks"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    },
+    "assists": [
+     {
+      "playerId": "5062433",
+      "number": "17",
+      "name": "Grayson Taylor"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062637",
+     "number": "29",
+     "name": "Chase Myers"
+    },
+    "assists": [
+     {
+      "playerId": "5062431",
+      "number": "28",
+      "name": "Cooper LeBlanc"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061497",
+     "number": "9",
+     "name": "Hayes Leinberger"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061893",
+     "number": "98",
+     "name": "Dawson Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 13,
+    "scorer": {
+     "playerId": "5061497",
+     "number": "9",
+     "name": "Hayes Leinberger"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
+ "start": "2026-11-27T15:00:00",
+ "gameNumber": 864,
+ "fetchedAt": "2026-12-20T01:13:49.637Z"
+}

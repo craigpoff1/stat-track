@@ -1,0 +1,328 @@
+{
+ "id": "2020873",
+ "dateText": "Friday, December 18, 2026 @ 4:00 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "Spartan Hockey Academy",
+  "teamId": "402391",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/90f85aab-1980-4034-adc8-0f06d76702a3_Spartan Hockey Academy.png",
+  "score": 7
+ },
+ "away": {
+  "name": "Capital City Knights",
+  "teamId": "402386",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/c439e010-e73d-46da-bbd4-3cb9a8d15405_Capital City Knights.jpg",
+  "score": 4
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 2,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 2,
+   "away": 0
+  },
+  {
+   "label": "3",
+   "home": 3,
+   "away": 3
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "14:17",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "14:02",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "13:18",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "12:45",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "09:08",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "05:55",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "09:43",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:41",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "13:05",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:29",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "06:55",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "04:15",
+   "side": "home",
+   "team": "Spartan Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "03:05",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "02:40",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 12,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 9,
+   "away": 1
+  },
+  {
+   "label": "3",
+   "home": 15,
+   "away": 4
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [],
+    "basis": "only goal left"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [
+     {
+      "playerId": "5061479",
+      "number": "71",
+      "name": "Niko Doenz"
+     },
+     {
+      "playerId": "5060863",
+      "number": "11",
+      "name": "Sterling Fyten"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [
+     {
+      "playerId": "5060863",
+      "number": "11",
+      "name": "Sterling Fyten"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5062443",
+     "number": "8",
+     "name": "Oscar LaGarde"
+    },
+    "assists": [
+     {
+      "playerId": "5062613",
+      "number": "2",
+      "name": "Wyatt May"
+     },
+     {
+      "playerId": "5061479",
+      "number": "71",
+      "name": "Niko Doenz"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061619",
+     "number": "17",
+     "name": "Lauren Sawatzky"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5061158",
+     "number": "29",
+     "name": "Lochlan Evans"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062412",
+     "number": "67",
+     "name": "Kaden O'Connell"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-12-18T16:00:00",
+ "gameNumber": 1101,
+ "fetchedAt": "2026-12-20T01:14:05.791Z"
+}

@@ -255,13 +255,34 @@ for (const g of games) {
     });
   }
 
+  // --- inferred scoring (team-only games): read from the league's recap and checked against the
+  // timeline (recap.mjs). Kept in p.inferred, never added to the official totals above.
+  const inferredBy = new Map(); // event index -> recap goal
+  if (g.teamOnly && g.inferred) {
+    const credit = (s, who, key) => {
+      const p = players.get(who.playerId);
+      if (!p) return;
+      const inf = (p.inferred ??= { g: 0, a: 0, pts: 0, games: 0, log: [] });
+      let entry = inf.log.find((l) => l.gameId === g.id);
+      if (!entry) { entry = { gameId: g.id, date, opp: side[other(s)].id, home: s === 'home', g: 0, a: 0, pts: 0 }; inf.log.push(entry); inf.games++; }
+      for (const x of [inf, entry]) { x[key]++; x.pts++; }
+    };
+    for (const x of g.inferred.goals) {
+      inferredBy.set(x.event, x);
+      credit(g.events[x.event].side, x.scorer, 'g');
+      for (const a of x.assists) credit(g.events[x.event].side, a, 'a');
+    }
+    for (const x of g.inferred.untimed) credit(x.side, x.scorer, 'g');
+  }
+
   gameSummaries.push({
     id: g.id, gameNumber: g.gameNumber, date: g.start, rink: g.rink,
     home: { id: side.home.id, score: g.home.score }, away: { id: side.away.id, score: g.away.score },
     periods: g.periods,
     shotsByPeriod: g.shotsByPeriod || [],
-    events: g.events.map((e) => ({
+    events: g.events.map((e, i) => ({
       ...e,
+      ...(inferredBy.has(i) ? { inferred: { scorer: inferredBy.get(i).scorer, assists: inferredBy.get(i).assists } } : {}),
       teamId: side[e.side].id,
       playerId: e.type === 'goal' ? pid(e.side, e.scorer) : pid(e.side, e.player),
       assists: e.assists?.map((a) => ({ ...a, playerId: pid(e.side, a) })),
@@ -270,6 +291,9 @@ for (const g of games) {
     goalies: g.goalies.map(({ side: s, playerId, number, name, seconds, ga, shots, saves }) => ({ teamId: side[s].id, playerId, number, name, seconds, ga, shots, saves })),
     goalieNotes,
     teamOnly: !!g.teamOnly,
+    // 'confident' = the league's own box score; 'inferred' = player stats read from the recap
+    playerStats: g.teamOnly ? 'inferred' : 'confident',
+    inferred: g.teamOnly && g.inferred ? { untimed: g.inferred.untimed.map((x) => ({ teamId: side[x.side].id, period: x.period, scorer: x.scorer })), rejected: g.inferred.rejected } : null,
     warnings: g.warnings,
   });
 }
@@ -496,6 +520,17 @@ for (const ev of eventsList) {
   });
 }
 
+// Which dates have which kind of player stats. Confident = official box scores. Inferred = scorers
+// read from recaps, so totals there are a floor: goals the recap didn't pin down are uncredited.
+const span = (list) => ({ from: list[0].date.slice(0, 10), through: list.at(-1).date.slice(0, 10), games: list.length });
+const boxGames = gameSummaries.filter((g) => !g.teamOnly && g.skaters.length), recapGames = gameSummaries.filter((g) => g.teamOnly && g.inferred);
+const playerStatPeriods = [
+  ...(boxGames.length ? [{ confidence: 'confident', source: 'official game sheets', ...span(boxGames) }] : []),
+  ...(recapGames.length ? [{ confidence: 'inferred', source: 'league game recaps', ...span(recapGames),
+    goals: recapGames.reduce((n, g) => n + g.home.score + g.away.score, 0),
+    goalsCredited: recapGames.reduce((n, g) => n + g.events.filter((e) => e.inferred).length + g.inferred.untimed.length, 0) }] : []),
+];
+
 const out = {
   meta: {
     updatedAt: new Date().toISOString(),
@@ -509,6 +544,7 @@ const out = {
     scoreOnlyGames: scoreOnly,
     // Date of the last league game with a box score; later games are team-only (or score-only).
     playerStatsThrough: gameSummaries.filter((g) => !g.teamOnly && g.skaters.length).at(-1)?.date?.slice(0, 10) || null,
+    playerStatPeriods,
     teamOnlyGames: gameSummaries.filter((g) => g.teamOnly).length,
     gamesScheduled: schedule.length,
     regulationMinutes: config.regulationMinutes,

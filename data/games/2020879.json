@@ -1,0 +1,335 @@
+{
+ "id": "2020879",
+ "dateText": "Friday, December 18, 2026 @ 5:30 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "Saints Pro Hockey Academy",
+  "teamId": "402383",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/4a596d15-bb5b-4be5-970f-3b1d406dfe79_Saints Pro Hockey Academy.png",
+  "score": 3
+ },
+ "away": {
+  "name": "Rebels Hockey Academy",
+  "teamId": "402389",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/e4190762-7ba9-4471-81f8-e1bd679cd552_Rebels Hockey Academy.png",
+  "score": 4
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 3
+  },
+  {
+   "label": "2",
+   "home": 0,
+   "away": 0
+  },
+  {
+   "label": "3",
+   "home": 2,
+   "away": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "11:48",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "11:48",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "11:29",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "10:20",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Boarding - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "05:48",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "05:42",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "04:13",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "02:17",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "08:44",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "07:50",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "05:13",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "03:19",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "13:56",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "11:19",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "09:35",
+   "side": "home",
+   "team": "Saints Pro Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "02:37",
+   "side": "away",
+   "team": "Rebels Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 5,
+   "away": 10
+  },
+  {
+   "label": "2",
+   "home": 5,
+   "away": 5
+  },
+  {
+   "label": "3",
+   "home": 10,
+   "away": 5
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061764",
+     "number": "19",
+     "name": "Bash Beech"
+    },
+    "assists": [
+     {
+      "playerId": "5060785",
+      "number": "88",
+      "name": "Kaleb Chartrand"
+     },
+     {
+      "playerId": "5061599",
+      "number": "87",
+      "name": "Liam Eisenkrein"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5062807",
+     "number": "66",
+     "name": "Rayland Gordon"
+    },
+    "assists": [
+     {
+      "playerId": "5062976",
+      "number": "4",
+      "name": "Ryan Bailey"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [
+     {
+      "playerId": "5062976",
+      "number": "4",
+      "name": "Ryan Bailey"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061764",
+     "number": "19",
+     "name": "Bash Beech"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061902",
+     "number": "29",
+     "name": "Jacob Damiza"
+    },
+    "assists": [
+     {
+      "playerId": "5062450",
+      "number": "71",
+      "name": "Matteo Sorochan"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
+ "start": "2026-12-18T17:30:00",
+ "gameNumber": 1107,
+ "fetchedAt": "2026-12-20T01:14:06.857Z"
+}

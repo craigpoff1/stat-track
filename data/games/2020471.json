@@ -201,7 +201,13 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [],
+  "untimed": [],
+  "rejected": "recap score does not match the final"
+ },
  "start": "2026-11-15T16:00:00",
  "gameNumber": 699,
- "fetchedAt": "2026-11-16T15:58:49.442Z"
+ "fetchedAt": "2026-12-20T01:13:40.576Z"
 }

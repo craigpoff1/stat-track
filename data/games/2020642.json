@@ -1,0 +1,257 @@
+{
+ "id": "2020642",
+ "dateText": "Friday, November 27, 2026 @ 6:00 p.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "HC Calgary Bandits",
+  "teamId": "402385",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/388dc9f4-4c10-4318-91bf-cbcf3d9492c3_HC Calgary Bandits.png",
+  "score": 8
+ },
+ "away": {
+  "name": "Capital City Knights",
+  "teamId": "402386",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/c439e010-e73d-46da-bbd4-3cb9a8d15405_Capital City Knights.jpg",
+  "score": 1
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 4,
+   "away": 0
+  },
+  {
+   "label": "3",
+   "home": 4,
+   "away": 0
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "09:55",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "11:46",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "10:37",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "06:35",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "06:13",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "14:23",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "09:36",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:37",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "05:37",
+   "side": "home",
+   "team": "HC Calgary Bandits",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 11,
+   "away": 10
+  },
+  {
+   "label": "2",
+   "home": 15,
+   "away": 2
+  },
+  {
+   "label": "3",
+   "home": 10,
+   "away": 8
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061475",
+     "number": "16",
+     "name": "miles priestner"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5062318",
+     "number": "61",
+     "name": "Prym Rozwadowski"
+    },
+    "assists": [
+     {
+      "playerId": "5061236",
+      "number": "87",
+      "name": "Kleve Rozwadowski"
+     },
+     {
+      "playerId": "5062701",
+      "number": "4",
+      "name": "Ryder O'Reilly"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [],
+    "basis": "game-winner"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062860",
+     "number": "59",
+     "name": "Kobe Voyer"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    },
+    "assists": [
+     {
+      "playerId": "5061822",
+      "number": "45",
+      "name": "Manakveer Grewal"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    }
+   }
+  ],
+  "rejected": null
+ },
+ "start": "2026-11-27T18:00:00",
+ "gameNumber": 870,
+ "fetchedAt": "2026-12-20T01:13:51.590Z"
+}

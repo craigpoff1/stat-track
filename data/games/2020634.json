@@ -157,7 +157,98 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062651",
+     "number": "20",
+     "name": "Knox Meidinger"
+    },
+    "assists": [
+     {
+      "playerId": "5061581",
+      "number": "93",
+      "name": "Hudson Epp"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5060465",
+     "number": "88",
+     "name": "Kashton Fedun"
+    },
+    "assists": [
+     {
+      "playerId": "5061619",
+      "number": "17",
+      "name": "Lauren Sawatzky"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5061703",
+     "number": "7",
+     "name": "Sawyer Seeney"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061581",
+     "number": "93",
+     "name": "Hudson Epp"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5062450",
+     "number": "71",
+     "name": "Matteo Sorochan"
+    },
+    "assists": [
+     {
+      "playerId": "5062157",
+      "number": "86",
+      "name": "Kayden Catimbang"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5061902",
+     "number": "29",
+     "name": "Jacob Damiza"
+    },
+    "assists": [
+     {
+      "playerId": "5062686",
+      "number": "98",
+      "name": "Jre Pincemin"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-25T16:30:00",
  "gameNumber": 862,
- "fetchedAt": "2026-11-26T18:34:15.590Z"
+ "fetchedAt": "2026-12-20T01:13:48.656Z"
 }

@@ -247,7 +247,89 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    },
+    "assists": [
+     {
+      "playerId": "5061616",
+      "number": "16",
+      "name": "Huxley Copeland"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062318",
+     "number": "61",
+     "name": "Prym Rozwadowski"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5062860",
+     "number": "59",
+     "name": "Kobe Voyer"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 18,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062701",
+     "number": "4",
+     "name": "Ryder O'Reilly"
+    }
+   },
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-15T09:00:00",
  "gameNumber": 717,
- "fetchedAt": "2026-11-26T18:34:07.336Z"
+ "fetchedAt": "2026-12-20T01:13:36.572Z"
 }

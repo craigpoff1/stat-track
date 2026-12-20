@@ -227,7 +227,130 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061599",
+     "number": "87",
+     "name": "Liam Eisenkrein"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061653",
+     "number": "7",
+     "name": "Hayes Gavin"
+    },
+    "assists": [
+     {
+      "playerId": "5061650",
+      "number": "18",
+      "name": "Nash Gavin"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [
+     {
+      "playerId": "5060863",
+      "number": "11",
+      "name": "Sterling Fyten"
+     },
+     {
+      "playerId": "5061653",
+      "number": "7",
+      "name": "Hayes Gavin"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5062443",
+     "number": "8",
+     "name": "Oscar LaGarde"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061653",
+     "number": "7",
+     "name": "Hayes Gavin"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-15T12:00:00",
  "gameNumber": 720,
- "fetchedAt": "2026-11-16T15:58:47.222Z"
+ "fetchedAt": "2026-12-20T01:13:38.590Z"
 }

@@ -159,7 +159,92 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061404",
+     "number": "17",
+     "name": "Hudson Nate"
+    },
+    "assists": [
+     {
+      "playerId": "5061894",
+      "number": "79",
+      "name": "Hayes Conway"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5060632",
+     "number": "13",
+     "name": "Brooks Hurt"
+    },
+    "assists": [
+     {
+      "playerId": "5061115",
+      "number": "29",
+      "name": "Dominik Brkic"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5060840",
+     "number": "98",
+     "name": "Mason MacDonald"
+    },
+    "assists": [
+     {
+      "playerId": "5060783",
+      "number": "71",
+      "name": "Cohen Waltho"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5062441",
+     "number": "96",
+     "name": "Caden Conway"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062646",
+     "number": "18",
+     "name": "Isaac Pannekoek"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-15T10:30:00",
  "gameNumber": 719,
- "fetchedAt": "2026-11-16T15:58:45.993Z"
+ "fetchedAt": "2026-12-20T01:13:37.572Z"
 }

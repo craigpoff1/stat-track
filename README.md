@@ -23,6 +23,7 @@ Tournament sites (RAMP) + HPL (Kreezee) ──► scripts/events.mjs ──► d
 |---|---|
 | `scripts/scrape.mjs` | HSL: reads the division calendar, fetches new/changed final game pages (incremental; re-checks recent games for stat corrections). Fails loudly if the league's page layout changes. |
 | `scripts/parse.mjs` | Parsers for RAMP calendars and game sheets (header, scoring + shots by period, timeline, box score, goalies). Shared by HSL and RAMP tournament sites. |
+| `scripts/recap.mjs` | Infers scorers from league recaps for games with no box score, checked against the official goal timeline. |
 | `scripts/events.mjs` | Tournaments + external leagues (see below). Never fails the overall update. |
 | `scripts/build.mjs` | Standings, player/goalie/team stats, goalie-sheet validation, tournament standings, team/player identity linking, encryption. |
 | `scripts/config.mjs` | HSL season / division / "my team" ids. |
@@ -100,5 +101,6 @@ Game sheets are entered by volunteers. Known issues, all handled and shown on th
   Bad lines are shown but left out of save % / GAA; a ⓘ icon explains each adjustment.
 - Occasional impossible clock times (e.g. `06:86`) — excluded from timing analytics.
 - Some sheets have no shots table; some tournament sheets have one team's box score empty.
-- League standings PIM can include penalties not on the sheets. League AI recaps are ignored.
+- League standings PIM can include penalties not on the sheets. League AI recaps are used only for games after the
+  league stopped publishing player names (Nov 2026), to infer goals and assists, shown apart from official stats.
 - HPL (Kreezee) publishes only scores and rosters — no scorers, shots, penalties or goalie stats.

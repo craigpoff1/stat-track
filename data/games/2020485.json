@@ -271,7 +271,76 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5062450",
+     "number": "71",
+     "name": "Matteo Sorochan"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [
+     {
+      "playerId": "5060805",
+      "number": "21",
+      "name": "Leo Renaud"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5062701",
+     "number": "4",
+     "name": "Ryder O'Reilly"
+    },
+    "assists": [
+     {
+      "playerId": "5060805",
+      "number": "21",
+      "name": "Leo Renaud"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5062058",
+     "number": "10",
+     "name": "Wyatt Hamilton"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-14T17:45:00",
  "gameNumber": 713,
- "fetchedAt": "2026-11-16T15:58:44.135Z"
+ "fetchedAt": "2026-12-20T01:13:34.572Z"
 }

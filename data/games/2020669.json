@@ -1,0 +1,230 @@
+{
+ "id": "2020669",
+ "dateText": "Sunday, November 29, 2026 @ 7:30 a.m.",
+ "rink": "Mundare Arena",
+ "status": "Final",
+ "home": {
+  "name": "MOB Hockey",
+  "teamId": "402388",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/20299e0a-3462-42fa-97f9-a52c826508c8_MOB Hockey.png",
+  "score": 4
+ },
+ "away": {
+  "name": "Saints Pro Hockey Academy",
+  "teamId": "402383",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/4a596d15-bb5b-4be5-970f-3b1d406dfe79_Saints Pro Hockey Academy.png",
+  "score": 1
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 4,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 0,
+   "away": 0
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 0
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "10:40",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "08:28",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "08:00",
+   "side": "away",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "06:59",
+   "side": "home",
+   "team": "MOB Hockey",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "06:05",
+   "side": "away",
+   "team": "Saints Pro Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "05:00",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "03:17",
+   "side": "home",
+   "team": "MOB Hockey",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "00:26",
+   "side": "away",
+   "team": "Saints Pro Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 14,
+   "away": 3
+  },
+  {
+   "label": "2",
+   "home": 12,
+   "away": 3
+  },
+  {
+   "label": "3",
+   "home": 9,
+   "away": 5
+  }
+ ],
+ "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061891",
+     "number": "71",
+     "name": "Zane Janvier"
+    },
+    "assists": [
+     {
+      "playerId": "5062637",
+      "number": "29",
+      "name": "Chase Myers"
+     },
+     {
+      "playerId": "5061893",
+      "number": "98",
+      "name": "Dawson Moore"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    },
+    "assists": [
+     {
+      "playerId": "5062433",
+      "number": "17",
+      "name": "Grayson Taylor"
+     }
+    ],
+    "basis": "game-winner"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5062450",
+     "number": "71",
+     "name": "Matteo Sorochan"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5060768",
+     "number": "16",
+     "name": "Jack Harris"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061893",
+     "number": "98",
+     "name": "Dawson Moore"
+    },
+    "assists": [
+     {
+      "playerId": "5062433",
+      "number": "17",
+      "name": "Grayson Taylor"
+     },
+     {
+      "playerId": "5062637",
+      "number": "29",
+      "name": "Chase Myers"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
+ "start": "2026-11-29T07:30:00",
+ "gameNumber": 897,
+ "fetchedAt": "2026-12-20T01:13:56.611Z"
+}

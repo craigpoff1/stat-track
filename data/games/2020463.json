@@ -303,7 +303,113 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [],
+    "basis": "power play"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [
+     {
+      "playerId": "5061584",
+      "number": "35",
+      "name": "Noah Auger"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5061252",
+     "number": "96",
+     "name": "Hank Heal"
+    }
+   },
+   {
+    "side": "away",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061989",
+     "number": "9",
+     "name": "Nolan Stewart"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    }
+   },
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5062613",
+     "number": "2",
+     "name": "Wyatt May"
+    }
+   },
+   {
+    "side": "away",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061252",
+     "number": "96",
+     "name": "Hank Heal"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-13T16:15:00",
  "gameNumber": 691,
- "fetchedAt": "2026-11-16T15:58:35.649Z"
+ "fetchedAt": "2026-12-20T01:13:25.403Z"
 }

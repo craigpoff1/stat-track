@@ -325,7 +325,152 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062509",
+     "number": "8",
+     "name": "Brooks Bohner"
+    },
+    "assists": [
+     {
+      "playerId": "5062441",
+      "number": "96",
+      "name": "Caden Conway"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061548",
+     "number": "20",
+     "name": "Colson Smith"
+    },
+    "assists": [],
+    "basis": "game-winner"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061548",
+     "number": "20",
+     "name": "Colson Smith"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061404",
+     "number": "17",
+     "name": "Hudson Nate"
+    },
+    "assists": [
+     {
+      "playerId": "5061431",
+      "number": "71",
+      "name": "Bostin Murray"
+     },
+     {
+      "playerId": "5061707",
+      "number": "23",
+      "name": "Paisley Goodstriker-Chalifoux"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5060632",
+     "number": "13",
+     "name": "Brooks Hurt"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061404",
+     "number": "17",
+     "name": "Hudson Nate"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5060655",
+     "number": "19",
+     "name": "Sawyer Carlson"
+    },
+    "assists": [
+     {
+      "playerId": "5060457",
+      "number": "22",
+      "name": "Bo Norton"
+     },
+     {
+      "playerId": "5061707",
+      "number": "23",
+      "name": "Paisley Goodstriker-Chalifoux"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5062441",
+     "number": "96",
+     "name": "Caden Conway"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 17,
+    "scorer": {
+     "playerId": "5060655",
+     "number": "19",
+     "name": "Sawyer Carlson"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 25,
+    "scorer": {
+     "playerId": "5060622",
+     "number": "98",
+     "name": "Colten Gauer"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-22T08:15:00",
  "gameNumber": 827,
- "fetchedAt": "2026-11-26T18:34:14.177Z"
+ "fetchedAt": "2026-12-20T01:13:47.637Z"
 }

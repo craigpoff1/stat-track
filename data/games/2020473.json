@@ -167,7 +167,70 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061590",
+     "number": "96",
+     "name": "Hayden Sullivan"
+    },
+    "assists": [
+     {
+      "playerId": "5062565",
+      "number": "66",
+      "name": "Tucker Dorran"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5062565",
+     "number": "66",
+     "name": "Tucker Dorran"
+    },
+    "assists": [],
+    "basis": "interval"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062565",
+     "number": "66",
+     "name": "Tucker Dorran"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-14T10:15:00",
  "gameNumber": 701,
- "fetchedAt": "2026-11-16T15:58:39.394Z"
+ "fetchedAt": "2026-12-20T01:13:29.547Z"
 }

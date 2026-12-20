@@ -279,7 +279,92 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061804",
+     "number": "9",
+     "name": "Doc Desmet"
+    },
+    "assists": [],
+    "basis": "only goal left"
+   },
+   {
+    "event": 4,
+    "scorer": {
+     "playerId": "5060830",
+     "number": "16",
+     "name": "Owen Roberts"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062662",
+     "number": "89",
+     "name": "Ladd Periard"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 17,
+    "scorer": {
+     "playerId": "5061196",
+     "number": "11",
+     "name": "Bodie Patterson"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061611",
+     "number": "34",
+     "name": "Owen Brito"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5060783",
+     "number": "71",
+     "name": "Cohen Waltho"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5062662",
+     "number": "89",
+     "name": "Ladd Periard"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-21T19:30:00",
  "gameNumber": 817,
- "fetchedAt": "2026-11-26T18:34:13.117Z"
+ "fetchedAt": "2026-12-20T01:13:46.648Z"
 }

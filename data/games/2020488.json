@@ -219,7 +219,100 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5060614",
+     "number": "71",
+     "name": "Owen Yuskow"
+    },
+    "assists": [],
+    "basis": "game-winner"
+   },
+   {
+    "event": 9,
+    "scorer": {
+     "playerId": "5061434",
+     "number": "13",
+     "name": "Kash Bala"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5062419",
+     "number": "11",
+     "name": "Tanner Corrigan"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5060460",
+     "number": "91",
+     "name": "Noah Kaiser"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5061434",
+     "number": "13",
+     "name": "Kash Bala"
+    }
+   },
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5061436",
+     "number": "77",
+     "name": "Henry Olineck"
+    }
+   },
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5061429",
+     "number": "98",
+     "name": "Cabot Doucet"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5062640",
+     "number": "6",
+     "name": "Keir Kendall"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-14T18:30:00",
  "gameNumber": 716,
- "fetchedAt": "2026-11-16T15:58:45.062Z"
+ "fetchedAt": "2026-12-20T01:13:35.565Z"
 }

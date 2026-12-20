@@ -263,7 +263,60 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5061653",
+     "number": "7",
+     "name": "Hayes Gavin"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 15,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [
+     {
+      "playerId": "5062662",
+      "number": "89",
+      "name": "Ladd Periard"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 18,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 19,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-21T09:30:00",
  "gameNumber": 767,
- "fetchedAt": "2026-11-26T18:34:11.189Z"
+ "fetchedAt": "2026-12-20T01:13:44.602Z"
 }

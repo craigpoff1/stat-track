@@ -245,7 +245,80 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    },
+    "assists": [],
+    "basis": "first goal"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    },
+    "assists": [
+     {
+      "playerId": "5062613",
+      "number": "2",
+      "name": "Wyatt May"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    },
+    "assists": [],
+    "basis": "shorthanded"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061252",
+     "number": "96",
+     "name": "Hank Heal"
+    },
+    "assists": [],
+    "basis": "shorthanded"
+   },
+   {
+    "event": 16,
+    "scorer": {
+     "playerId": "5061764",
+     "number": "19",
+     "name": "Bash Beech"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-14T14:45:00",
  "gameNumber": 708,
- "fetchedAt": "2026-11-16T15:58:42.246Z"
+ "fetchedAt": "2026-12-20T01:13:32.559Z"
 }

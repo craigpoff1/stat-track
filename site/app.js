@@ -309,7 +309,7 @@
       for (const e of g.ev) {
         if (e.type === 'penalty') { s += `<rect class="fev${on}" data-x="${x(e.t)}" x="${x(e.t) - 1}" y="${H - m.b - 6}" width="2" height="6" fill="var(--ink3)" ${tip(`${e.time} P${e.period} · Penalty`, `${e.player?.name ? e.player.name + ', ' : ''}${team(e.teamId).short} · ${e.infraction || ''} (${e.minutes} min)`)}/>`; continue; }
         const n = e.side === 'home' ? e.score[0] : e.score[1];
-        s += `<g class="fev${on}" data-x="${x(e.t)}" data-side="${e.side}" ${tip(`${e.time} P${e.period} · ${code.away} ${e.score[1]}–${e.score[0]} ${code.home}`, `${e.scorer ? `${e.scorer.name} (${team(e.teamId).short})` : `${team(e.teamId).short} goal`}${e.moment && e.moment !== 'Opening goal' ? ' · ' + e.moment : ''}${e.tags.length ? ' · ' + e.tags.join(', ') : ''}`)}><circle cx="${x(e.t)}" cy="${y(n)}" r="11" class="hit"/><circle class="fdot" cx="${x(e.t)}" cy="${y(n)}" r="4.5" fill="${col[e.side]}" stroke="var(--panel)" stroke-width="2"/></g>`;
+        s += `<g class="fev${on}" data-x="${x(e.t)}" data-side="${e.side}" ${tip(`${e.time} P${e.period} · ${code.away} ${e.score[1]}–${e.score[0]} ${code.home}`, `${e.scorer ? `${e.scorer.name} (${team(e.teamId).short})` : e.inferred ? `${e.inferred.scorer.name} (${team(e.teamId).short}, inferred)` : `${team(e.teamId).short} goal`}${e.moment && e.moment !== 'Opening goal' ? ' · ' + e.moment : ''}${e.tags.length ? ' · ' + e.tags.join(', ') : ''}`)}><circle cx="${x(e.t)}" cy="${y(n)}" r="11" class="hit"/><circle class="fdot" cx="${x(e.t)}" cy="${y(n)}" r="4.5" fill="${col[e.side]}" stroke="var(--panel)" stroke-width="2"/></g>`;
       }
       s += `<line class="fc-head" x1="${m.l}" x2="${m.l}" y1="${m.t - 4}" y2="${H - m.b}" style="opacity:${done ? 0 : 1}"/>
         <text class="fc-ro" x="${m.l + 2}" y="12" style="font-size:13px;font-weight:700;letter-spacing:.06em">${code.away} <tspan class="fc-a">${done ? g.away.score : 0}</tspan> – <tspan class="fc-h">${done ? g.home.score : 0}</tspan> ${code.home}<tspan class="fc-clk" style="fill:var(--ink3);font-weight:600"> ${done ? '· FINAL' : ''}</tspan></text>
@@ -613,8 +613,25 @@
   }
 
   // HSL stopped publishing player names in Nov 2026: later games are team-only (scores, shots, timeline).
-  const frozenNote = () => (S.meta.teamOnlyGames && S.meta.playerStatsThrough
-    ? `<div class="note frozen">Player stats are through ${esc(dt(S.meta.playerStatsThrough))}: the league stopped publishing player names after that. Scores, standings, team stats and game flow are still current.</div>` : '');
+  // Their goals and assists are inferred from the league's recaps, and always shown apart from official totals.
+  const infPeriod = () => (S.meta.playerStatPeriods || []).find((x) => x.confidence === 'inferred');
+  const frozenNote = () => {
+    if (!S.meta.teamOnlyGames || !S.meta.playerStatsThrough) return '';
+    const inf = infPeriod();
+    return `<div class="note frozen"><b>Confident through ${esc(dt(S.meta.playerStatsThrough))}</b> (official game sheets). ${inf
+      ? `<b>Inferred from ${esc(dt(inf.from))} to ${esc(dt(inf.through))}</b>: the league stopped publishing player names, so goals and assists since then are read from its game recaps. They cover ${inf.goalsCredited} of ${inf.goals} goals, some will be wrong, and they are never added to the official totals.`
+      : 'The league stopped publishing player names after that.'} Scores, standings, team stats and game flow are still current.</div>`;
+  };
+  const infCol = () => (infPeriod() ? [{ key: 'inf', label: 'INF', val: (p) => p.inferred?.pts || 0, html: (p) => (p.inferred ? `<span class="inf">${p.inferred.pts}</span>` : '–'),
+    title: `Inferred points since ${dt(infPeriod().from)}, from league recaps. Not included in the other columns.` }] : []);
+  const inferredPanel = (p) => {
+    const inf = infPeriod(); if (!inf) return '';
+    const x = p.inferred;
+    return `<div style="margin-bottom:18px">${panel(`Since ${esc(dt(inf.from))} · inferred`, (x ? `
+      <div class="stats">${[['Goals', x.g], ['Assists', x.a], ['Points', x.pts], ['Games with a point', x.games]].map(([l, v]) => `<div class="st"><span class="l">${l}</span><span class="v inf">${v}</span></div>`).join('')}</div>
+      <div class="pb"><div class="tw"><table class="gl"><thead><tr><th class="l">Date</th><th class="l">Opp</th><th>Result</th><th>G</th><th>A</th><th>PTS</th></tr></thead><tbody>${x.log.slice().reverse().map((g) => `<tr><td class="l"><a class="lnk" href="#/game/${g.gameId}">${dt(g.date)}</a></td><td class="l">${g.home ? 'vs' : '@'} ${esc(team(g.opp).code)}</td><td>${result(g.gameId, p.teamId)}</td><td>${g.g}</td><td>${g.a}</td><td class="pts inf" style="font-size:16px">${g.pts}</td></tr>`).join('')}</tbody></table></div></div>` : '<div class="empty">No goals or assists found in the recaps</div>') + `
+      <div class="note">Read from the league's game recaps and checked against the official goal timeline. Recaps skip some goals and most assists, so treat this as directional.</div>`, { meta: 'Not in the totals above' })}</div>`;
+  };
   const firstsList = (items, { showPlayer = false } = {}) => (items.length
     ? `<ol class="evs">${items.map((f) => `<li class="ev moment"><span class="pn">${f.kind === 'first' ? '★' : '◆'}</span><span class="tc">${dt(f.date)}</span><span class="who"><b>${showPlayer ? `${playerLink(f.player.id, f.player.name)} · ` : ''}${esc(f.label)}</b><span>${f.gameId ? `<a class="lnk" href="#/game/${f.gameId}">vs ${esc(team(f.opp).short)}</a>` : ''}</span></span><span></span></li>`).join('')}</ol>`
     : '<div class="empty">Nothing yet — it\'s early</div>');
@@ -847,6 +864,7 @@
         { key: 'mpg', label: 'MPG', cls: 'hm', val: (p) => p.multiPointGames, title: 'Multi-point games' },
         { key: 'strk', label: 'STRK', cls: 'hm', val: (p) => p.pointStreak.current, html: (p) => p.pointStreak.current || '–', title: 'Current point streak' },
         { key: 'pim', label: 'PIM', cls: 'hm', val: (p) => p.pim, title: 'Penalty minutes' },
+        ...infCol(),
       ], { key: 'pts', rowCls: (p) => (favs.has(p.id) || String(p.teamId) === myTeamId() ? 'me' : ''), rowAttrs: (p) => `data-team="${esc(p.teamId)}" data-name="${esc(p.name.toLowerCase())}"` });
       sortable($('#goalies'), D().goalies, goalieCols(true), { key: 'min', rowCls: (g) => (String(g.teamId) === myTeamId() ? 'me' : '') });
       const sel = $('#sk-team'), q = $('#sk-q');
@@ -999,6 +1017,7 @@
         { key: 'ppg', label: 'PPG', cls: 'hm', val: (p) => p.ppg }, { key: 'gwg', label: 'GWG', cls: 'hm', val: (p) => p.gwg },
         { key: 'strk', label: 'STRK', cls: 'hm', val: (p) => p.pointStreak.current, html: (p) => p.pointStreak.current || '–' },
         { key: 'pim', label: 'PIM', val: (p) => p.pim, title: 'Penalty minutes' },
+        ...infCol(),
       ], { key: 'pts', rowCls: (p) => (favs.has(p.id) ? 'me' : '') });
       sortable($('#tgoal'), D().goalies.filter((g) => String(g.teamId) === String(id)), goalieCols(false), { key: 'min' });
       sortable($('#h2h'), [...h2h.values()], [
@@ -1108,6 +1127,7 @@
         ${panel(`${esc(first)}'s season`, `<div class="pb"><div class="legend"><span><i style="background:var(--us)"></i>Goals</span><span><i style="background:var(--blue)"></i>Assists</span></div><div class="chart" id="pwk"></div></div>`, { gold: true, meta: 'Points by weekend' })}
         ${panel('Firsts &amp; milestones', `<div class="pb">${firstsList(p.firsts.slice().reverse())}</div>`, { meta: `${p.firsts.length}` })}
       </div>
+      ${inferredPanel(p)}
       ${D().goalieOf(id) ? goaliePanel(D().goalieOf(id)) : ''}`;
   }
 
@@ -1174,13 +1194,13 @@
             <div class="sub">Scoring summary</div>
             <ol class="evs">${g.ev.map((e) => {
               const t = team(e.teamId), home = e.side === 'home';
-              if (e.type === 'goal') return `<li class="ev"><span class="pn">${esc(plabel(e.period))}</span><span class="tc">${esc(e.time)}</span><span class="who"><b>${e.scorer ? playerLink(e.playerId, e.scorer.name) : esc(t.short) + ' goal'}</b>${e.tags.map((x) => `<span class="chip ${x === 'GWG' ? 'gwg' : ''}">${esc(x)}</span>`).join('')}${e.moment && e.moment !== 'Opening goal' ? `<span class="chip mo">${esc(e.moment)}</span>` : ''}<span>${esc(t.code)}${e.assists.length ? ' ·A: ' + e.assists.map((x) => playerLink(x.playerId, x.name)).join(', ') : g.teamOnly ? '' : ' ·Unassisted'}</span></span><span class="scr" style="color:${home ? 'var(--us)' : 'var(--red)'}">${e.score[1]}–${e.score[0]}</span></li>`;
+              if (e.type === 'goal') return `<li class="ev"><span class="pn">${esc(plabel(e.period))}</span><span class="tc">${esc(e.time)}</span><span class="who"><b>${e.scorer ? playerLink(e.playerId, e.scorer.name) : e.inferred ? playerLink(e.inferred.scorer.playerId, e.inferred.scorer.name) : esc(t.short) + ' goal'}</b>${e.inferred ? '<span class="chip infc" title="Read from the league recap, not an official game sheet">Inferred</span>' : ''}${e.tags.map((x) => `<span class="chip ${x === 'GWG' ? 'gwg' : ''}">${esc(x)}</span>`).join('')}${e.moment && e.moment !== 'Opening goal' ? `<span class="chip mo">${esc(e.moment)}</span>` : ''}<span>${esc(t.code)}${e.assists.length ? ' ·A: ' + e.assists.map((x) => playerLink(x.playerId, x.name)).join(', ') : e.inferred?.assists.length ? ' ·A: ' + e.inferred.assists.map((x) => playerLink(x.playerId, x.name)).join(', ') : g.teamOnly ? '' : ' ·Unassisted'}</span></span><span class="scr" style="color:${home ? 'var(--us)' : 'var(--red)'}">${e.score[1]}–${e.score[0]}</span></li>`;
               return `<li class="ev pen"><span class="pn">${esc(plabel(e.period))}</span><span class="tc">${esc(e.time)}</span><span class="who"><b>${e.player?.name ? playerLink(e.playerId, e.player.name) : esc(t.short) + ' penalty'} · ${e.minutes} min</b><span>${esc(t.code)} · ${esc(e.infraction || '')}</span></span><span class="scr" style="color:var(--ink3);font-size:12px">PEN</span></li>`;
             }).join('') || '<li class="empty">No events recorded</li>'}</ol>
           </div>
         </div>
       </section>
-      ${g.teamOnly ? `<div class="note frozen" style="margin-bottom:18px">The league stopped publishing player names from mid-November, so this game has no box score, scorers or goalie lines. Score, shots, penalties and game flow come from the league's game sheet.</div>` : `<div class="grid g-6-6">
+      ${g.teamOnly ? `<div class="note frozen" style="margin-bottom:18px">The league no longer publishes player names, so this game has no box score or goalie lines. Score, shots, penalties and game flow come from its game sheet. ${g.inferred && !g.inferred.rejected ? `Scorers marked <b>Inferred</b> are read from the league's recap and can be wrong.${g.inferred.untimed.length ? ` The recap also credits goals to ${g.inferred.untimed.map((x) => `${playerLink(x.scorer.playerId, x.scorer.name)} (period ${esc(x.period)})`).join(', ')}, without saying which.` : ''}` : g.inferred?.rejected ? 'No scorers are shown because the recap is missing or describes a different score.' : ''}</div>` : `<div class="grid g-6-6">
         ${panel(`${esc(a.short)} · box score`, `<div class="pb">${boxTable(a)}</div>`)}
         ${panel(`${esc(h.short)} · box score`, `<div class="pb">${boxTable(h)}</div>`)}
       </div>`}`;

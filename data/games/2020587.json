@@ -185,7 +185,118 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 1,
+    "scorer": {
+     "playerId": "5061653",
+     "number": "7",
+     "name": "Hayes Gavin"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 2,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062455",
+     "number": "82",
+     "name": "Lucas Balfour"
+    },
+    "assists": [
+     {
+      "playerId": "5061479",
+      "number": "71",
+      "name": "Niko Doenz"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [
+     {
+      "playerId": "5062443",
+      "number": "8",
+      "name": "Oscar LaGarde"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 8,
+    "scorer": {
+     "playerId": "5061404",
+     "number": "17",
+     "name": "Hudson Nate"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5060823",
+     "number": "19",
+     "name": "Pryce Park"
+    },
+    "assists": [
+     {
+      "playerId": "5061653",
+      "number": "7",
+      "name": "Hayes Gavin"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5062443",
+     "number": "8",
+     "name": "Oscar LaGarde"
+    },
+    "assists": [
+     {
+      "playerId": "5060863",
+      "number": "11",
+      "name": "Sterling Fyten"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061653",
+     "number": "7",
+     "name": "Hayes Gavin"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-21T19:15:00",
  "gameNumber": 815,
- "fetchedAt": "2026-11-26T18:34:12.142Z"
+ "fetchedAt": "2026-12-20T01:13:45.650Z"
 }

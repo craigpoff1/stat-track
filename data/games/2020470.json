@@ -263,7 +263,135 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "shorthanded"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 19,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "only goal of the period"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5060825",
+     "number": "20",
+     "name": "Matteo Park"
+    }
+   },
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062613",
+     "number": "2",
+     "name": "Wyatt May"
+    }
+   },
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062613",
+     "number": "2",
+     "name": "Wyatt May"
+    }
+   },
+   {
+    "side": "home",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062447",
+     "number": "17",
+     "name": "Jace Piche"
+    }
+   },
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    }
+   },
+   {
+    "side": "away",
+    "period": "1",
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061479",
+     "number": "71",
+     "name": "Niko Doenz"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061252",
+     "number": "96",
+     "name": "Hank Heal"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5061650",
+     "number": "18",
+     "name": "Nash Gavin"
+    }
+   },
+   {
+    "side": "home",
+    "period": "3",
+    "scorer": {
+     "playerId": "5060903",
+     "number": "68",
+     "name": "Fischer Lewko"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-14T08:45:00",
  "gameNumber": 698,
- "fetchedAt": "2026-11-16T15:58:38.464Z"
+ "fetchedAt": "2026-12-20T01:13:28.498Z"
 }

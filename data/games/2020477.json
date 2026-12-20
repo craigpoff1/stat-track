@@ -271,7 +271,95 @@
   }
  ],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5062508",
+     "number": "88",
+     "name": "Drake Gemmill"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 5,
+    "scorer": {
+     "playerId": "5062508",
+     "number": "88",
+     "name": "Drake Gemmill"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 6,
+    "scorer": {
+     "playerId": "5061404",
+     "number": "17",
+     "name": "Hudson Nate"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 11,
+    "scorer": {
+     "playerId": "5061548",
+     "number": "20",
+     "name": "Colson Smith"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 14,
+    "scorer": {
+     "playerId": "5061453",
+     "number": "10",
+     "name": "Ryder Gotch"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 18,
+    "scorer": {
+     "playerId": "5062508",
+     "number": "88",
+     "name": "Drake Gemmill"
+    },
+    "assists": [
+     {
+      "playerId": "5060457",
+      "number": "22",
+      "name": "Bo Norton"
+     },
+     {
+      "playerId": "5061707",
+      "number": "23",
+      "name": "Paisley Goodstriker-Chalifoux"
+     }
+    ],
+    "basis": "time"
+   }
+  ],
+  "untimed": [],
+  "rejected": null
+ },
  "start": "2026-11-14T13:15:00",
  "gameNumber": 705,
- "fetchedAt": "2026-11-16T15:58:41.308Z"
+ "fetchedAt": "2026-12-20T01:13:31.536Z"
 }

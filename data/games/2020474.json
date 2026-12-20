@@ -317,7 +317,151 @@
  "warnings": [],
  "shotsByPeriod": [],
  "teamOnly": true,
+ "inferred": {
+  "source": "recap",
+  "goals": [
+   {
+    "event": 0,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 3,
+    "scorer": {
+     "playerId": "5062701",
+     "number": "4",
+     "name": "Ryder O'Reilly"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 7,
+    "scorer": {
+     "playerId": "5060778",
+     "number": "19",
+     "name": "Landon Iuliano"
+    },
+    "assists": [
+     {
+      "playerId": "5062860",
+      "number": "59",
+      "name": "Kobe Voyer"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 10,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 12,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 17,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 19,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [
+     {
+      "playerId": "5062976",
+      "number": "4",
+      "name": "Ryan Bailey"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 24,
+    "scorer": {
+     "playerId": "5062860",
+     "number": "59",
+     "name": "Kobe Voyer"
+    },
+    "assists": [],
+    "basis": "time"
+   },
+   {
+    "event": 25,
+    "scorer": {
+     "playerId": "5061024",
+     "number": "98",
+     "name": "Kyler Moore"
+    },
+    "assists": [
+     {
+      "playerId": "5062807",
+      "number": "66",
+      "name": "Rayland Gordon"
+     }
+    ],
+    "basis": "time"
+   },
+   {
+    "event": 26,
+    "scorer": {
+     "playerId": "5062976",
+     "number": "4",
+     "name": "Ryan Bailey"
+    },
+    "assists": [],
+    "basis": "time"
+   }
+  ],
+  "untimed": [
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061236",
+     "number": "87",
+     "name": "Kleve Rozwadowski"
+    }
+   },
+   {
+    "side": "home",
+    "period": "2",
+    "scorer": {
+     "playerId": "5061720",
+     "number": "23",
+     "name": "Amirah Khangura"
+    }
+   }
+  ],
+  "rejected": null
+ },
  "start": "2026-11-14T11:45:00",
  "gameNumber": 702,
- "fetchedAt": "2026-11-16T15:58:40.362Z"
+ "fetchedAt": "2026-12-20T01:13:30.550Z"
 }
