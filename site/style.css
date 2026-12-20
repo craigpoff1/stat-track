@@ -555,3 +555,5 @@ div.ld{cursor:default}
 /* ---------- inferred stats (from league recaps): always visibly different from official ---------- */
 .inf{color:#8DB8FF;font-style:italic}
 .chip.infc{border-color:#8DB8FF;color:#8DB8FF;border-style:dashed}
+.spot .split{font-size:13px;line-height:1.5;margin-top:10px;color:var(--ink2)}
+.note.frozen .linkbtn{text-decoration:underline}

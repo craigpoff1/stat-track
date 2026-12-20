@@ -613,24 +613,25 @@
   }
 
   // HSL stopped publishing player names in Nov 2026: later games are team-only (scores, shots, timeline).
-  // Their goals and assists are inferred from the league's recaps, and always shown apart from official totals.
+  // Their goals and assists are inferred from the league's recaps, and added to player totals unless the viewer
+  // switches to official only (see withInferred); the split always stays visible.
   const infPeriod = () => (S.meta.playerStatPeriods || []).find((x) => x.confidence === 'inferred');
   const frozenNote = () => {
     if (!S.meta.teamOnlyGames || !S.meta.playerStatsThrough) return '';
     const inf = infPeriod();
     return `<div class="note frozen"><b>Confident through ${esc(dt(S.meta.playerStatsThrough))}</b> (official game sheets). ${inf
-      ? `<b>Inferred from ${esc(dt(inf.from))} to ${esc(dt(inf.through))}</b>: the league stopped publishing player names, so goals and assists since then are read from its game recaps. They cover ${inf.goalsCredited} of ${inf.goals} goals, some will be wrong, and they are never added to the official totals.`
+      ? `<b>Inferred from ${esc(dt(inf.from))} to ${esc(dt(inf.through))}</b>: the league stopped publishing player names, so goals and assists since then are read from its game recaps. They cover ${inf.goalsCredited} of ${inf.goals} goals and some will be wrong. ${incI() ? 'Goals, assists and points <b>include</b> them; games played, per-game and other columns are official only.' : 'Showing <b>official stats only</b>.'} <button class="lnk linkbtn" type="button" data-inci="${incI() ? 0 : 1}">${incI() ? 'Show official only' : 'Include inferred stats'}</button>`
       : 'The league stopped publishing player names after that.'} Scores, standings, team stats and game flow are still current.</div>`;
   };
   const infCol = () => (infPeriod() ? [{ key: 'inf', label: 'INF', val: (p) => p.inferred?.pts || 0, html: (p) => (p.inferred ? `<span class="inf">${p.inferred.pts}</span>` : '–'),
-    title: `Inferred points since ${dt(infPeriod().from)}, from league recaps. Not included in the other columns.` }] : []);
+    title: `Inferred points since ${dt(infPeriod().from)}, from league recaps. ${incI() ? 'Already included in G, A and PTS.' : 'Not included in the other columns.'}` }] : []);
   const inferredPanel = (p) => {
     const inf = infPeriod(); if (!inf) return '';
     const x = p.inferred;
     return `<div style="margin-bottom:18px">${panel(`Since ${esc(dt(inf.from))} · inferred`, (x ? `
       <div class="stats">${[['Goals', x.g], ['Assists', x.a], ['Points', x.pts], ['Games with a point', x.games]].map(([l, v]) => `<div class="st"><span class="l">${l}</span><span class="v inf">${v}</span></div>`).join('')}</div>
       <div class="pb"><div class="tw"><table class="gl"><thead><tr><th class="l">Date</th><th class="l">Opp</th><th>Result</th><th>G</th><th>A</th><th>PTS</th></tr></thead><tbody>${x.log.slice().reverse().map((g) => `<tr><td class="l"><a class="lnk" href="#/game/${g.gameId}">${dt(g.date)}</a></td><td class="l">${g.home ? 'vs' : '@'} ${esc(team(g.opp).code)}</td><td>${result(g.gameId, p.teamId)}</td><td>${g.g}</td><td>${g.a}</td><td class="pts inf" style="font-size:16px">${g.pts}</td></tr>`).join('')}</tbody></table></div></div>` : '<div class="empty">No goals or assists found in the recaps</div>') + `
-      <div class="note">Read from the league's game recaps and checked against the official goal timeline. Recaps skip some goals and most assists, so treat this as directional.</div>`, { meta: 'Not in the totals above' })}</div>`;
+      <div class="note">Read from the league's game recaps and checked against the official goal timeline. Recaps skip some goals and most assists, so treat this as directional.</div>`, { meta: incI() ? 'Included in the totals above' : 'Not in the totals above' })}</div>`;
   };
   const firstsList = (items, { showPlayer = false } = {}) => (items.length
     ? `<ol class="evs">${items.map((f) => `<li class="ev moment"><span class="pn">${f.kind === 'first' ? '★' : '◆'}</span><span class="tc">${dt(f.date)}</span><span class="who"><b>${showPlayer ? `${playerLink(f.player.id, f.player.name)} · ` : ''}${esc(f.label)}</b><span>${f.gameId ? `<a class="lnk" href="#/game/${f.gameId}">vs ${esc(team(f.opp).short)}</a>` : ''}</span></span><span></span></li>`).join('')}</ol>`
@@ -746,7 +747,7 @@
     return players.map((p) => {
       const t = team(p.teamId);
       const tag = playerById.has(p.id) ? 'a' : 'div';
-      return `<${tag} class="ld ${highlight(p) ? 'me' : ''}" ${tag === 'a' ? `href="#/player/${p.id}"` : ''}><span class="n">${rankLabel(p, pool)}</span>${logo(t)}<span class="nm"><b>${esc(p.name)}</b><span>#${esc(p.number)} · ${esc(t.short)}${p.gp != null ? ` · ${p.gp} GP` : ''}</span></span><span class="ga">${p.g}G ${p.a}A</span><span class="p">${p.pts}</span></${tag}>`;
+      return `<${tag} class="ld ${highlight(p) ? 'me' : ''}" ${tag === 'a' ? `href="#/player/${p.id}"` : ''}><span class="n">${rankLabel(p, pool)}</span>${logo(t)}<span class="nm"><b>${esc(p.name)}</b><span>#${esc(p.number)} · ${esc(t.short)}${p.off ? ` · ${p.off.pts} + <i class="inf">${p.inferred.pts} inferred</i>` : p.gp != null ? ` · ${p.gp} GP` : ''}</span></span><span class="ga">${p.g}G ${p.a}A</span><span class="p">${p.pts}</span></${tag}>`;
     }).join('');
   }
 
@@ -857,7 +858,7 @@
         { key: 'gp', label: 'GP', val: (p) => p.gp, title: 'Games played' },
         { key: 'g', label: 'G', val: (p) => p.g }, { key: 'a', label: 'A', val: (p) => p.a },
         { key: 'pts', label: 'PTS', val: (p) => p.pts, html: (p) => `<span class="pts">${p.pts}</span>` },
-        { key: 'ppgp', label: 'P/GP', val: (p) => p.ptsPerGame, html: (p) => p.ptsPerGame.toFixed(2), title: 'Points per game' },
+        { key: 'ppgp', label: 'P/GP', val: (p) => p.ptsPerGame, html: (p) => p.ptsPerGame.toFixed(2), title: 'Points per game (official games only)' },
         { key: 'ppg', label: 'PPG', cls: 'hm', val: (p) => p.ppg, title: 'Power-play goals' },
         { key: 'shg', label: 'SHG', cls: 'hm', val: (p) => p.shg, title: 'Shorthanded goals' },
         { key: 'gwg', label: 'GWG', cls: 'hm', val: (p) => p.gwg, title: 'Game-winning goals (as recorded by the league)' },
@@ -1013,7 +1014,7 @@
         { key: 'gp', label: 'GP', val: (p) => p.gp },
         { key: 'g', label: 'G', val: (p) => p.g }, { key: 'a', label: 'A', val: (p) => p.a },
         { key: 'pts', label: 'PTS', val: (p) => p.pts, html: (p) => `<span class="pts">${p.pts}</span>` },
-        { key: 'ppgp', label: 'P/GP', val: (p) => p.ptsPerGame, html: (p) => p.ptsPerGame.toFixed(2), title: 'Points per game' },
+        { key: 'ppgp', label: 'P/GP', val: (p) => p.ptsPerGame, html: (p) => p.ptsPerGame.toFixed(2), title: 'Points per game (official games only)' },
         { key: 'ppg', label: 'PPG', cls: 'hm', val: (p) => p.ppg }, { key: 'gwg', label: 'GWG', cls: 'hm', val: (p) => p.gwg },
         { key: 'strk', label: 'STRK', cls: 'hm', val: (p) => p.pointStreak.current, html: (p) => p.pointStreak.current || '–' },
         { key: 'pim', label: 'PIM', val: (p) => p.pim, title: 'Penalty minutes' },
@@ -1106,6 +1107,7 @@
           <h3>${esc(first)}<span>${esc(rest.join(' '))}</span></h3>
           <div class="pos">${role} · ${esc(S.meta.division)}</div>
           <div class="line">${[['GP', p.gp], ['G', p.g], ['A', p.a], ['PTS', p.pts]].map(([l, v]) => `<div><b data-count="${v}">0</b><span>${l}</span></div>`).join('')}</div>
+          ${p.off ? `<div class="split">${p.off.g} G, ${p.off.a} A confident<br><span class="inf">+ ${p.inferred.g} G, ${p.inferred.a} A inferred</span><br>GP is official games only</div>` : ''}
           <div class="act"><button class="btn ${isFav ? 'on' : ''}" id="fav">${isFav ? '★ Following' : '☆ Follow'}</button></div>
         </div>
         <div class="body">
@@ -1468,7 +1470,7 @@
       </div>` : ''}
 
       <div class="grid g-7-5">
-        ${panel('Who to key on', `<div class="tw"><table class="gl"><thead><tr><th class="l">Player</th><th title="Games played">GP</th><th>G</th><th>A</th><th>PTS</th><th title="Points per game">P/GP</th><th class="hm" title="Power-play goals">PPG</th><th title="Points in the player's last 4 games">Last 4 GP</th></tr></thead><tbody>${threats}</tbody></table></div>${frozenNote()}
+        ${panel('Who to key on', `<div class="tw"><table class="gl"><thead><tr><th class="l">Player</th><th title="Games played">GP</th><th>G</th><th>A</th><th>PTS</th><th title="Points per game (official games only)">P/GP</th><th class="hm" title="Power-play goals">PPG</th><th title="Points in the player's last 4 games">Last 4 GP</th></tr></thead><tbody>${threats}</tbody></table></div>${frozenNote()}
           <div class="pb">${kv([
             ['Top two goal scorers', `${pctS(d.top2Share)} of goals`],
             ['Different goal scorers', d.scorers],
@@ -1634,7 +1636,21 @@
     const all = { games: [...S.games, ...mapped], players, skaters, playerOf: (id) => byId.get(id) || playerById.get(id), goalies, goalieOf: (id) => gAll.get(id), teamOf, finalsOf, tCount: mapped.length, mapped: new Map(mapped.map((g) => [g.id, g])), events: [...new Set(mapped.map((g) => g.eventName))] };
     DS = { league, all };
   }
-  const D = () => (incT() && DS ? DS.all : DS.league);
+  // Combined player totals (the default, owner decision 2026-12-19): official + inferred goals and assists.
+  // Works on copies; p.off keeps the official numbers, and everything per game (GP, P/GP, logs, streaks,
+  // PPG...) stays official, because recaps don't say who played.
+  const combined = new Map(); // base dataset -> its combined version
+  const withInferred = (base) => {
+    if (combined.has(base)) return combined.get(base);
+    const add = (p) => (p?.inferred ? { ...p, off: { g: p.g, a: p.a, pts: p.pts }, g: p.g + p.inferred.g, a: p.a + p.inferred.a, pts: p.pts + p.inferred.pts } : p && { ...p });
+    const players = base.players.map(add), byId = new Map(players.map((p) => [p.id, p]));
+    const skaters = players.filter((p) => !p.isGoalie || p.pts > 0).sort((a, b) => b.pts - a.pts || b.g - a.g || a.name.localeCompare(b.name));
+    let rk = 0, prev = null; skaters.forEach((p, i) => { if (p.pts !== prev) rk = i + 1; p.rank = rk; prev = p.pts; });
+    const out = { ...base, players, skaters, playerOf: (id) => byId.get(id) || base.playerOf(id) };
+    combined.set(base, out); return out;
+  };
+  const incI = () => !!infPeriod() && store.get('incInferred', true) !== false;
+  const D = () => { const base = incT() && DS ? DS.all : DS.league; return incI() ? withInferred(base) : base; };
   // shown on views whose numbers change with the toggle
   const incNote = (teamId) => {
     if (!incT() || !DS?.all.tCount) return '';
@@ -2042,7 +2058,7 @@
     searchIndex = [
       ...S.players.map((p) => {
         const t = team(p.teamId);
-        return { type: 'player', id: p.id, label: p.name, sub: `#${p.number} · ${t.name}${p.isGoalie ? ' · Goalie' : goalieById.has(p.id) ? ' · Skater & goalie' : ''}`, extra: p.isGoalie ? '' : `${p.pts} PTS`, href: `#/player/${p.id}`, t, words: words(p.name, p.number, '#' + p.number, t.name, t.short, t.code, goalieById.has(p.id) ? 'goalie goalies' : ''), boost: (String(p.teamId) === me ? 3 : 0) + p.pts / 100 };
+        return { type: 'player', id: p.id, label: p.name, sub: `#${p.number} · ${t.name}${p.isGoalie ? ' · Goalie' : goalieById.has(p.id) ? ' · Skater & goalie' : ''}`, extra: p.isGoalie ? '' : `${D().playerOf(p.id).pts} PTS`, href: `#/player/${p.id}`, t, words: words(p.name, p.number, '#' + p.number, t.name, t.short, t.code, goalieById.has(p.id) ? 'goalie goalies' : ''), boost: (String(p.teamId) === me ? 3 : 0) + p.pts / 100 };
       }),
       ...S.teams.map((t) => ({ type: 'team', id: t.id, label: t.name, sub: `${ordinal(t.rank)} · ${t.w}-${t.l}-${t.t}`, href: `#/team/${t.id}`, t, words: words(t.name, t.short, t.code), boost: String(t.id) === me ? 2 : 0 })),
       ...S.teams.map((t) => ({ type: 'scout', id: t.id, label: `Scouting report: ${t.short}`, sub: String(t.id) === me ? 'Self-scout' : 'Keys to the game, threats, goalies', href: `#/scout/${t.id}`, t, words: words(t.name, t.short, t.code, 'scout', 'scouting', 'report'), boost: 0 })),
@@ -2093,7 +2109,7 @@
     const me = team(myTeamId());
     return [
       { type: 'team', label: me.name, sub: 'Your team', href: '#/', t: me },
-      ...[...favPlayers()].map((id) => playerById.get(id)).map((p) => ({ type: 'player', label: p.name, sub: `#${p.number} · ${team(p.teamId).name} · Following`, extra: `${p.pts} PTS`, href: `#/player/${p.id}`, t: team(p.teamId) })),
+      ...[...favPlayers()].map((id) => D().playerOf(id)).map((p) => ({ type: 'player', label: p.name, sub: `#${p.number} · ${team(p.teamId).name} · Following`, extra: `${p.pts} PTS`, href: `#/player/${p.id}`, t: team(p.teamId) })),
       { type: 'scout', label: 'Scouting report: next opponent', sub: 'Keys to the game', href: '#/scout' },
       ...['Standings|#/standings', 'Leaders|#/skaters', 'Weekends|#/weekend', 'Schedule|#/schedule'].map((x) => { const [label, href] = x.split('|'); return { type: 'page', label, sub: 'Page', href }; }),
     ];
@@ -2167,6 +2183,8 @@
     if (!e.target.closest('#tmenu')) closeTeamMenu();
     const tg = e.target.closest('[data-inct]');
     if (tg) { store.set('incTourn', tg.dataset.inct === '1'); render(); return; }
+    const ig = e.target.closest('[data-inci]');
+    if (ig) { store.set('incInferred', ig.dataset.inci === '1'); buildSearchIndex(); render(); return; }
     const tt = e.target.closest('[data-ttab]');
     if (tt) { e.preventDefault(); showTeamTab(tt.dataset.ttab); return; }
     const sc = e.target.closest('[data-scroll]');

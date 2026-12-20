@@ -102,5 +102,5 @@ Game sheets are entered by volunteers. Known issues, all handled and shown on th
 - Occasional impossible clock times (e.g. `06:86`) — excluded from timing analytics.
 - Some sheets have no shots table; some tournament sheets have one team's box score empty.
 - League standings PIM can include penalties not on the sheets. League AI recaps are used only for games after the
-  league stopped publishing player names (Nov 2026), to infer goals and assists, shown apart from official stats.
+  league stopped publishing player names (Nov 2026), to infer goals and assists. Player totals include them by default, with the split shown and an official-only switch.
 - HPL (Kreezee) publishes only scores and rosters — no scorers, shots, penalties or goalie stats.
