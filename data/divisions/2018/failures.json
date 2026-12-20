@@ -2,5 +2,53 @@
  "2020508": {
   "firstSeen": "2026-11-26T18:34:22.512Z",
   "lastError": "page structure not recognized (missing away teamId)"
+ },
+ "2020637": {
+  "firstSeen": "2026-12-20T01:17:03.817Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020643": {
+  "firstSeen": "2026-12-20T01:17:06.861Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020647": {
+  "firstSeen": "2026-12-20T01:17:07.857Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020661": {
+  "firstSeen": "2026-12-20T01:17:15.885Z",
+  "lastError": "page structure not recognized (missing away teamId)"
+ },
+ "2020677": {
+  "firstSeen": "2026-12-20T01:17:22.868Z",
+  "lastError": "page structure not recognized (missing away teamId)"
+ },
+ "2020689": {
+  "firstSeen": "2026-12-20T01:17:28.987Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020723": {
+  "firstSeen": "2026-12-20T01:17:29.951Z",
+  "lastError": "page structure not recognized (missing away teamId)"
+ },
+ "2020881": {
+  "firstSeen": "2026-12-20T01:17:43.741Z",
+  "lastError": "page structure not recognized (missing away teamId)"
+ },
+ "2020883": {
+  "firstSeen": "2026-12-20T01:17:41.708Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020908": {
+  "firstSeen": "2026-12-20T01:17:46.662Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020914": {
+  "firstSeen": "2026-12-20T01:17:50.640Z",
+  "lastError": "page structure not recognized (missing home teamId)"
+ },
+ "2020942": {
+  "firstSeen": "2026-12-20T01:17:53.646Z",
+  "lastError": "page structure not recognized (missing away teamId)"
  }
 }

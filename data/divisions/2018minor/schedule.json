@@ -727,9 +727,9 @@
   "location": "Millet Agriplex Arena",
   "home": "North Stars Hockey Academy",
   "away": "Coast 2 Coast",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 5
  },
  {
   "id": "2020696",
@@ -739,9 +739,9 @@
   "location": "Millet Agriplex Arena",
   "home": "South Sask Academy",
   "away": "O2 Grizzlies",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 8
  },
  {
   "id": "2020701",
@@ -751,9 +751,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Coast 2 Coast",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 11
  },
  {
   "id": "2020705",
@@ -763,9 +763,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Wolverines Hockey Academy",
   "away": "Bow Valley Jr. Bigfoot",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 10,
+  "awayScore": 4
  },
  {
   "id": "2020709",
@@ -775,9 +775,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Spartan Hockey Academy",
   "away": "North Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 8
  },
  {
   "id": "2020714",
@@ -787,9 +787,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Coast 2 Coast",
   "away": "Wolverines Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 10,
+  "awayScore": 1
  },
  {
   "id": "2020718",
@@ -799,9 +799,9 @@
   "location": "Millet Agriplex Arena",
   "home": "HC Calgary Bandits",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 20,
+  "awayScore": 0
  },
  {
   "id": "2020724",
@@ -811,9 +811,9 @@
   "location": "Millet Agriplex Arena",
   "home": "O2 Grizzlies",
   "away": "South Sask Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 10,
+  "awayScore": 3
  },
  {
   "id": "2020729",
@@ -823,9 +823,9 @@
   "location": "Millet Agriplex Arena",
   "home": "North Stars Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 8
  },
  {
   "id": "2020733",
@@ -835,9 +835,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Coast 2 Coast",
   "away": "South Sask Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 9,
+  "awayScore": 4
  },
  {
   "id": "2020739",
@@ -847,21 +847,9 @@
   "location": "Millet Agriplex Arena",
   "home": "O2 Grizzlies",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
- },
- {
-  "id": "2020741",
-  "gameNumber": 969,
-  "start": "2026-12-05T23:58:00",
-  "end": "2026-12-05T23:59:00",
-  "location": "",
-  "home": "Wolverines Hockey Academy",
-  "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 15,
+  "awayScore": 0
  },
  {
   "id": "2020742",
@@ -871,9 +859,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Bow Valley Jr. Bigfoot",
   "away": "Coast 2 Coast",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 9
  },
  {
   "id": "2020746",
@@ -883,9 +871,9 @@
   "location": "Millet Agriplex Arena",
   "home": "HC Calgary Bandits",
   "away": "South Sask Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 14,
+  "awayScore": 3
  },
  {
   "id": "2020747",
@@ -895,9 +883,9 @@
   "location": "Penhold Regional Multiplex",
   "home": "Spartan Hockey Academy",
   "away": "Wolverines Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 6
  },
  {
   "id": "2020752",
@@ -907,9 +895,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Bow Valley Jr. Bigfoot",
   "away": "North Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 7
  },
  {
   "id": "2020757",
@@ -919,9 +907,9 @@
   "location": "Millet Agriplex Arena",
   "home": "HC Calgary Bandits",
   "away": "Coast 2 Coast",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 6
  },
  {
   "id": "2020760",
@@ -931,9 +919,9 @@
   "location": "Penhold Regional Multiplex",
   "home": "Wolverines Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 1
  },
  {
   "id": "2020761",
@@ -943,9 +931,9 @@
   "location": "Millet Agriplex Arena",
   "home": "Riggers Hockey Academy",
   "away": "O2 Grizzlies",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 16
  },
  {
   "id": "2020550",
@@ -955,9 +943,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Spartan Hockey Academy",
   "away": "Wolverines Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 6
  },
  {
   "id": "2020511",
@@ -967,9 +955,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Bow Valley Jr. Bigfoot",
   "away": "North Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 9
  },
  {
   "id": "2020565",
@@ -979,9 +967,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Wolverines Hockey Academy",
   "away": "Bow Valley Jr. Bigfoot",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 10,
+  "awayScore": 3
  },
  {
   "id": "2020529",
@@ -991,9 +979,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "North Stars Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 4
  },
  {
   "id": "2020817",
@@ -1003,9 +991,9 @@
   "location": "Nexsource 2",
   "home": "O2 Grizzlies",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 24,
+  "awayScore": 1
  },
  {
   "id": "2020583",
@@ -1015,9 +1003,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "North Stars Hockey Academy",
   "away": "Bow Valley Jr. Bigfoot",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 5
  },
  {
   "id": "2020622",
@@ -1027,9 +1015,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Wolverines Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 3
  },
  {
   "id": "2020593",
@@ -1039,9 +1027,9 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "North Stars Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 4
  },
  {
   "id": "2020605",
@@ -1051,21 +1039,21 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Bow Valley Jr. Bigfoot",
   "away": "Wolverines Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 7
  },
  {
-  "id": "2020866",
-  "gameNumber": 1094,
-  "start": "2026-12-13T15:30:00",
-  "end": "2026-12-13T17:00:00",
-  "location": "East Calgary Twin Arena Red",
-  "home": "Bow Valley Jr. Bigfoot",
-  "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "id": "2020741",
+  "gameNumber": 969,
+  "start": "2026-12-19T15:00:00",
+  "end": "2026-12-19T16:30:00",
+  "location": "West Edmonton Mall - Ice Palace",
+  "home": "Wolverines Hockey Academy",
+  "away": "Riggers Hockey Academy",
+  "final": true,
+  "homeScore": 16,
+  "awayScore": 2
  },
  {
   "id": "2020951",
@@ -1081,12 +1069,12 @@
  },
  {
   "id": "2021016",
-  "gameNumber": 1244,
-  "start": "2027-01-02T07:00:00",
-  "end": "2027-01-02T08:30:00",
+  "gameNumber": 1217,
+  "start": "2027-01-02T10:00:00",
+  "end": "2027-01-02T11:30:00",
   "location": "Banff Recreation Centre - Arena 1",
-  "home": "Bow Valley Jr. Bigfoot",
-  "away": "South Sask Academy",
+  "home": "South Sask Academy",
+  "away": "Spartan Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1105,21 +1093,9 @@
  },
  {
   "id": "2020989",
-  "gameNumber": 1217,
+  "gameNumber": 1223,
   "start": "2027-01-02T11:45:00",
   "end": "2027-01-02T13:15:00",
-  "location": "Banff Recreation Centre - Arena 1",
-  "home": "South Sask Academy",
-  "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
- },
- {
-  "id": "2020995",
-  "gameNumber": 1223,
-  "start": "2027-01-02T13:30:00",
-  "end": "2027-01-02T15:00:00",
   "location": "Banff Recreation Centre - Arena 1",
   "home": "Bow Valley Jr. Bigfoot",
   "away": "Riggers Hockey Academy",
@@ -1140,7 +1116,7 @@
   "awayScore": null
  },
  {
-  "id": "2021001",
+  "id": "2020995",
   "gameNumber": 1229,
   "start": "2027-01-02T15:15:00",
   "end": "2027-01-02T16:45:00",
@@ -1152,7 +1128,7 @@
   "awayScore": null
  },
  {
-  "id": "2021008",
+  "id": "2021001",
   "gameNumber": 1236,
   "start": "2027-01-02T17:00:00",
   "end": "2027-01-02T18:30:00",
@@ -1188,25 +1164,25 @@
   "awayScore": null
  },
  {
-  "id": "2021026",
-  "gameNumber": 1254,
-  "start": "2027-01-03T08:45:00",
-  "end": "2027-01-03T10:15:00",
+  "id": "2021008",
+  "gameNumber": 1244,
+  "start": "2027-01-03T08:00:00",
+  "end": "2027-01-03T09:30:00",
   "location": "Banff Recreation Centre - Arena 1",
-  "home": "Spartan Hockey Academy",
-  "away": "Riggers Hockey Academy",
+  "home": "Bow Valley Jr. Bigfoot",
+  "away": "South Sask Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
  },
  {
-  "id": "2021033",
-  "gameNumber": 1261,
-  "start": "2027-01-03T10:30:00",
-  "end": "2027-01-03T12:00:00",
+  "id": "2021026",
+  "gameNumber": 1254,
+  "start": "2027-01-03T09:45:00",
+  "end": "2027-01-03T11:15:00",
   "location": "Banff Recreation Centre - Arena 1",
-  "home": "O2 Grizzlies",
-  "away": "South Sask Academy",
+  "home": "Spartan Hockey Academy",
+  "away": "Riggers Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1224,10 +1200,22 @@
   "awayScore": null
  },
  {
+  "id": "2021033",
+  "gameNumber": 1261,
+  "start": "2027-01-03T11:30:00",
+  "end": "2027-01-03T13:00:00",
+  "location": "Banff Recreation Centre - Arena 1",
+  "home": "O2 Grizzlies",
+  "away": "South Sask Academy",
+  "final": false,
+  "homeScore": null,
+  "awayScore": null
+ },
+ {
   "id": "2021047",
   "gameNumber": 1275,
-  "start": "2027-01-03T12:15:00",
-  "end": "2027-01-03T13:45:00",
+  "start": "2027-01-03T13:15:00",
+  "end": "2027-01-03T14:45:00",
   "location": "Banff Recreation Centre - Arena 1",
   "home": "Riggers Hockey Academy",
   "away": "Bow Valley Jr. Bigfoot",
@@ -1250,8 +1238,8 @@
  {
   "id": "2021062",
   "gameNumber": 1290,
-  "start": "2027-01-03T14:00:00",
-  "end": "2027-01-03T15:30:00",
+  "start": "2027-01-03T15:00:00",
+  "end": "2027-01-03T16:30:00",
   "location": "Banff Recreation Centre - Arena 1",
   "home": "Spartan Hockey Academy",
   "away": "O2 Grizzlies",
@@ -1368,6 +1356,18 @@
   "awayScore": null
  },
  {
+  "id": "2021231",
+  "gameNumber": 1459,
+  "start": "2027-01-16T09:45:00",
+  "end": "2027-01-16T11:15:00",
+  "location": "Red Knight Arena (CFB Moose Jaw)",
+  "home": "South Sask Academy",
+  "away": "Bow Valley Jr. Bigfoot",
+  "final": false,
+  "homeScore": null,
+  "awayScore": null
+ },
+ {
   "id": "2021186",
   "gameNumber": 1414,
   "start": "2027-01-16T10:30:00",
@@ -1375,18 +1375,6 @@
   "location": "West Edmonton Mall - Ice Palace",
   "home": "Riggers Hockey Academy",
   "away": "O2 Grizzlies",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
- },
- {
-  "id": "2021190",
-  "gameNumber": 1418,
-  "start": "2027-01-16T11:30:00",
-  "end": "2027-01-16T13:00:00",
-  "location": "Red Knight Arena (CFB Moose Jaw)",
-  "home": "Wolverines Hockey Academy",
-  "away": "Bow Valley Jr. Bigfoot",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1404,13 +1392,13 @@
   "awayScore": null
  },
  {
-  "id": "2021210",
-  "gameNumber": 1438,
+  "id": "2021190",
+  "gameNumber": 1418,
   "start": "2027-01-16T15:00:00",
   "end": "2027-01-16T16:30:00",
   "location": "Red Knight Arena (CFB Moose Jaw)",
-  "home": "South Sask Academy",
-  "away": "Spartan Hockey Academy",
+  "home": "Wolverines Hockey Academy",
+  "away": "Bow Valley Jr. Bigfoot",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1428,13 +1416,13 @@
   "awayScore": null
  },
  {
-  "id": "2021231",
-  "gameNumber": 1459,
-  "start": "2027-01-16T18:30:00",
-  "end": "2027-01-16T20:00:00",
+  "id": "2021210",
+  "gameNumber": 1438,
+  "start": "2027-01-16T16:45:00",
+  "end": "2027-01-16T18:15:00",
   "location": "Red Knight Arena (CFB Moose Jaw)",
   "home": "South Sask Academy",
-  "away": "Bow Valley Jr. Bigfoot",
+  "away": "Spartan Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1711,6 +1699,18 @@
   "location": "TBA",
   "home": "O2 Grizzlies",
   "away": "HC Calgary Bandits",
+  "final": false,
+  "homeScore": null,
+  "awayScore": null
+ },
+ {
+  "id": "2020866",
+  "gameNumber": 1094,
+  "start": "2027-05-01T23:58:00",
+  "end": "2027-05-01T23:59:00",
+  "location": "",
+  "home": "Bow Valley Jr. Bigfoot",
+  "away": "Spartan Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null

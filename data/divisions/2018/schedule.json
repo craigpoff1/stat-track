@@ -1183,9 +1183,9 @@
   "location": "Hussar Arena",
   "home": "YYC Jays",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 13
  },
  {
   "id": "2020640",
@@ -1195,9 +1195,9 @@
   "location": "Viking Carena Complex",
   "home": "Saints Pro Hockey Academy",
   "away": "Rebels Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 11
  },
  {
   "id": "2020641",
@@ -1207,9 +1207,9 @@
   "location": "Hussar Arena",
   "home": "Sask Super Selects",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 4
  },
  {
   "id": "2020643",
@@ -1219,9 +1219,9 @@
   "location": "Viking Carena Complex",
   "home": "Northern Hockey Club",
   "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 5
  },
  {
   "id": "2020647",
@@ -1231,9 +1231,9 @@
   "location": "Hussar Arena",
   "home": "YYC Jays",
   "away": "Sauce Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 2
  },
  {
   "id": "2020649",
@@ -1243,9 +1243,9 @@
   "location": "Viking Carena Complex",
   "home": "Rebels Hockey Academy",
   "away": "Gorillas Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 4
  },
  {
   "id": "2020651",
@@ -1255,9 +1255,9 @@
   "location": "Hussar Arena",
   "home": "Sask Super Selects",
   "away": "Calgary Crusaders",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 6
  },
  {
   "id": "2020652",
@@ -1267,9 +1267,9 @@
   "location": "Viking Carena Complex",
   "home": "Aces Hockey Academy",
   "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 11,
+  "awayScore": 2
  },
  {
   "id": "2020654",
@@ -1279,9 +1279,9 @@
   "location": "Hussar Arena",
   "home": "Stars Hockey Academy",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 5
  },
  {
   "id": "2020657",
@@ -1291,9 +1291,9 @@
   "location": "Viking Carena Complex",
   "home": "Young Kings Hockey",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 2
  },
  {
   "id": "2020658",
@@ -1303,9 +1303,9 @@
   "location": "Hussar Arena",
   "home": "Sauce Hockey Academy",
   "away": "Sask Super Selects",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 13,
+  "awayScore": 4
  },
  {
   "id": "2020660",
@@ -1315,9 +1315,9 @@
   "location": "Viking Carena Complex",
   "home": "Saints Pro Hockey Academy",
   "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 1
  },
  {
   "id": "2020661",
@@ -1327,9 +1327,9 @@
   "location": "Hussar Arena",
   "home": "Spartan Hockey Academy",
   "away": "YYC Jays",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 1
  },
  {
   "id": "2020664",
@@ -1339,9 +1339,9 @@
   "location": "Viking Carena Complex",
   "home": "North Stars Academy Wild",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 3
  },
  {
   "id": "2020666",
@@ -1351,9 +1351,9 @@
   "location": "Hussar Arena",
   "home": "Calgary Crusaders",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 10,
+  "awayScore": 6
  },
  {
   "id": "2020668",
@@ -1363,9 +1363,9 @@
   "location": "Viking Carena Complex",
   "home": "MOB Hockey",
   "away": "Rebels Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 11
  },
  {
   "id": "2020671",
@@ -1375,9 +1375,9 @@
   "location": "Viking Carena Complex",
   "home": "MOB Hockey",
   "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 11,
+  "awayScore": 4
  },
  {
   "id": "2020672",
@@ -1387,9 +1387,9 @@
   "location": "Hussar Arena",
   "home": "Calgary Crusaders",
   "away": "Sask Super Selects",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 0
  },
  {
   "id": "2020674",
@@ -1399,9 +1399,9 @@
   "location": "Viking Carena Complex",
   "home": "Rebels Hockey Academy",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 5
  },
  {
   "id": "2020677",
@@ -1411,9 +1411,9 @@
   "location": "Hussar Arena",
   "home": "Sauce Hockey Academy",
   "away": "YYC Jays",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 10
  },
  {
   "id": "2020678",
@@ -1423,9 +1423,9 @@
   "location": "Viking Carena Complex",
   "home": "Capital City Knights",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 8
  },
  {
   "id": "2020680",
@@ -1435,9 +1435,9 @@
   "location": "Hussar Arena",
   "home": "Calgary Crusaders",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 0,
+  "awayScore": 10
  },
  {
   "id": "2020682",
@@ -1447,9 +1447,9 @@
   "location": "Viking Carena Complex",
   "home": "Aces Hockey Academy",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 12,
+  "awayScore": 1
  },
  {
   "id": "2020683",
@@ -1459,9 +1459,9 @@
   "location": "Hussar Arena",
   "home": "Stars Hockey Academy",
   "away": "Sauce Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 3
  },
  {
   "id": "2020686",
@@ -1471,9 +1471,9 @@
   "location": "Viking Carena Complex",
   "home": "Gorillas Hockey Academy",
   "away": "North Stars Academy Wild",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 3
  },
  {
   "id": "2020689",
@@ -1483,9 +1483,9 @@
   "location": "Viking Carena Complex",
   "home": "Northern Hockey Club",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 9,
+  "awayScore": 2
  },
  {
   "id": "2020723",
@@ -1495,21 +1495,33 @@
   "location": "Penhold Regional Multiplex",
   "home": "Gorillas Hockey Academy",
   "away": "YYC Jays",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 5
+ },
+ {
+  "id": "2020449",
+  "gameNumber": 677,
+  "start": "2026-12-05T14:00:00",
+  "end": "2026-12-05T15:30:00",
+  "location": "Great Plains Arena 2",
+  "home": "Spartan Hockey Academy",
+  "away": "Stars Hockey Academy",
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 0
  },
  {
   "id": "2020756",
   "gameNumber": 984,
   "start": "2026-12-06T12:00:00",
   "end": "2026-12-06T13:30:00",
-  "location": "Great Plains Arena 2",
+  "location": "Great Plains Arena 1",
   "home": "Sauce Hockey Academy",
   "away": "Calgary Crusaders",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 8
  },
  {
   "id": "2020772",
@@ -1519,9 +1531,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Capital City Knights",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 10
  },
  {
   "id": "2020789",
@@ -1531,9 +1543,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Capital City Knights",
   "away": "Sauce Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 11
  },
  {
   "id": "2020805",
@@ -1543,9 +1555,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Stars Hockey Academy",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 2
  },
  {
   "id": "2020821",
@@ -1555,9 +1567,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Sauce Hockey Academy",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 9,
+  "awayScore": 8
  },
  {
   "id": "2020831",
@@ -1567,9 +1579,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Young Kings Hockey",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 9,
+  "awayScore": 4
  },
  {
   "id": "2020843",
@@ -1577,11 +1589,11 @@
   "start": "2026-12-13T08:30:00",
   "end": "2026-12-13T10:00:00",
   "location": "East Calgary Twin Arena Blue",
-  "home": "Young Kings Hockey",
+  "home": "Capital City Knights",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 3,
+  "awayScore": 9
  },
  {
   "id": "2020851",
@@ -1590,10 +1602,10 @@
   "end": "2026-12-13T11:45:00",
   "location": "East Calgary Twin Arena Blue",
   "home": "Sauce Hockey Academy",
-  "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "away": "Young Kings Hockey",
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 6
  },
  {
   "id": "2020863",
@@ -1603,33 +1615,33 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Stars Hockey Academy",
   "away": "Sauce Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 1
  },
  {
   "id": "2020877",
   "gameNumber": 1105,
   "start": "2026-12-18T14:00:00",
   "end": "2026-12-18T15:30:00",
-  "location": "Martensville Sports Center",
-  "home": "Northern Hockey Club",
-  "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "location": "Martensville Recreation Centre",
+  "home": "Queen City Young Guns",
+  "away": "Spartan Hockey Academy",
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 16
  },
  {
   "id": "2020883",
   "gameNumber": 1111,
   "start": "2026-12-18T15:45:00",
   "end": "2026-12-18T17:15:00",
-  "location": "Martensville Sports Center",
-  "home": "Sask Super Selects",
-  "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "location": "Martensville Recreation Centre",
+  "home": "Northern Hockey Club",
+  "away": "Sask Super Selects",
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 11
  },
  {
   "id": "2020875",
@@ -1639,9 +1651,9 @@
   "location": "Viking Carena Complex",
   "home": "Calgary Crusaders",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 8
  },
  {
   "id": "2020881",
@@ -1651,9 +1663,9 @@
   "location": "Viking Carena Complex",
   "home": "Rebels Hockey Academy",
   "away": "YYC Jays",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 11,
+  "awayScore": 4
  },
  {
   "id": "2020894",
@@ -1663,9 +1675,9 @@
   "location": "Langham Centennial Arena",
   "home": "North Stars Academy Wild",
   "away": "Queen City Young Guns",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 5
  },
  {
   "id": "2020893",
@@ -1675,9 +1687,9 @@
   "location": "Viking Carena Complex",
   "home": "Gorillas Hockey Academy",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 8,
+  "awayScore": 4
  },
  {
   "id": "2020908",
@@ -1687,9 +1699,9 @@
   "location": "Langham Centennial Arena",
   "home": "Northern Hockey Club",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 7
  },
  {
   "id": "2020899",
@@ -1697,11 +1709,11 @@
   "start": "2026-12-19T10:15:00",
   "end": "2026-12-19T11:45:00",
   "location": "Viking Carena Complex",
-  "home": "YYC Jays",
+  "home": "Calgary Crusaders",
   "away": "Aces Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 7
  },
  {
   "id": "2020905",
@@ -1709,11 +1721,11 @@
   "start": "2026-12-19T12:00:00",
   "end": "2026-12-19T13:30:00",
   "location": "Viking Carena Complex",
-  "home": "Rebels Hockey Academy",
-  "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "home": "MOB Hockey",
+  "away": "Rebels Hockey Academy",
+  "final": true,
+  "homeScore": 11,
+  "awayScore": 6
  },
  {
   "id": "2020922",
@@ -1723,9 +1735,9 @@
   "location": "Langham Centennial Arena",
   "home": "North Stars Academy Wild",
   "away": "Sask Super Selects",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 4
  },
  {
   "id": "2020914",
@@ -1733,11 +1745,11 @@
   "start": "2026-12-19T13:45:00",
   "end": "2026-12-19T15:15:00",
   "location": "Viking Carena Complex",
-  "home": "Calgary Crusaders",
+  "home": "YYC Jays",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 2
  },
  {
   "id": "2020931",
@@ -1747,9 +1759,9 @@
   "location": "Langham Centennial Arena",
   "home": "Queen City Young Guns",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 11
  },
  {
   "id": "2020921",
@@ -1758,10 +1770,10 @@
   "end": "2026-12-19T17:00:00",
   "location": "Viking Carena Complex",
   "home": "Gorillas Hockey Academy",
-  "away": "YYC Jays",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "away": "Calgary Crusaders",
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 8
  },
  {
   "id": "2020942",
@@ -1769,11 +1781,11 @@
   "start": "2026-12-19T17:00:00",
   "end": "2026-12-19T18:30:00",
   "location": "Langham Centennial Arena",
-  "home": "Northern Hockey Club",
-  "away": "Sask Super Selects",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "home": "Sask Super Selects",
+  "away": "Northern Hockey Club",
+  "final": true,
+  "homeScore": 14,
+  "awayScore": 2
  },
  {
   "id": "2020929",
@@ -1782,10 +1794,10 @@
   "end": "2026-12-19T18:45:00",
   "location": "Viking Carena Complex",
   "home": "Aces Hockey Academy",
-  "away": "Rebels Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "away": "MOB Hockey",
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 0
  },
  {
   "id": "2020936",
@@ -1793,8 +1805,8 @@
   "start": "2026-12-19T19:00:00",
   "end": "2026-12-19T20:30:00",
   "location": "Viking Carena Complex",
-  "home": "MOB Hockey",
-  "away": "Calgary Crusaders",
+  "home": "Rebels Hockey Academy",
+  "away": "YYC Jays",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1804,7 +1816,7 @@
   "gameNumber": 1172,
   "start": "2026-12-20T07:00:00",
   "end": "2026-12-20T08:30:00",
-  "location": "Martensville Sports Center",
+  "location": "Martensville Recreation Centre",
   "home": "Spartan Hockey Academy",
   "away": "North Stars Academy Wild",
   "final": false,
@@ -1818,7 +1830,7 @@
   "end": "2026-12-20T09:30:00",
   "location": "Viking Carena Complex",
   "home": "Gorillas Hockey Academy",
-  "away": "Rebels Hockey Academy",
+  "away": "Saints Pro Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1828,7 +1840,7 @@
   "gameNumber": 1180,
   "start": "2026-12-20T08:45:00",
   "end": "2026-12-20T10:15:00",
-  "location": "Martensville Sports Center",
+  "location": "Martensville Recreation Centre",
   "home": "Queen City Young Guns",
   "away": "Northern Hockey Club",
   "final": false,
@@ -1842,7 +1854,7 @@
   "end": "2026-12-20T11:15:00",
   "location": "Viking Carena Complex",
   "home": "MOB Hockey",
-  "away": "Saints Pro Hockey Academy",
+  "away": "Rebels Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1852,7 +1864,7 @@
   "gameNumber": 1194,
   "start": "2026-12-20T10:30:00",
   "end": "2026-12-20T12:00:00",
-  "location": "Martensville Sports Center",
+  "location": "Martensville Recreation Centre",
   "home": "Sask Super Selects",
   "away": "North Stars Academy Wild",
   "final": false,
@@ -1962,7 +1974,7 @@
   "end": "2027-01-08T14:45:00",
   "location": "Penhold Regional Multiplex",
   "home": "YYC Jays",
-  "away": "Saints Pro Hockey Academy",
+  "away": "Northern Hockey Club",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -1973,7 +1985,7 @@
   "start": "2027-01-08T13:30:00",
   "end": "2027-01-08T15:00:00",
   "location": "Mundare Arena",
-  "home": "MOB Hockey",
+  "home": "North Stars Academy Wild",
   "away": "Gorillas Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2010,7 +2022,7 @@
   "end": "2027-01-08T18:15:00",
   "location": "Penhold Regional Multiplex",
   "home": "Young Kings Hockey",
-  "away": "Northern Hockey Club",
+  "away": "Saints Pro Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2045,7 +2057,7 @@
   "start": "2027-01-08T18:45:00",
   "end": "2027-01-08T20:15:00",
   "location": "Mundare Arena",
-  "home": "North Stars Academy Wild",
+  "home": "MOB Hockey",
   "away": "Stars Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2070,7 +2082,7 @@
   "end": "2027-01-09T09:30:00",
   "location": "Mundare Arena",
   "home": "Queen City Young Guns",
-  "away": "Capital City Knights",
+  "away": "Rebels Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2093,7 +2105,7 @@
   "start": "2027-01-09T11:30:00",
   "end": "2027-01-09T13:00:00",
   "location": "Penhold Regional Multiplex",
-  "home": "Spartan Hockey Academy",
+  "home": "Northern Hockey Club",
   "away": "Saints Pro Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2105,7 +2117,7 @@
   "start": "2027-01-09T11:30:00",
   "end": "2027-01-09T13:00:00",
   "location": "Mundare Arena",
-  "home": "MOB Hockey",
+  "home": "Stars Hockey Academy",
   "away": "Rebels Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2117,7 +2129,7 @@
   "start": "2027-01-09T13:15:00",
   "end": "2027-01-09T14:45:00",
   "location": "Penhold Regional Multiplex",
-  "home": "Northern Hockey Club",
+  "home": "Spartan Hockey Academy",
   "away": "YYC Jays",
   "final": false,
   "homeScore": null,
@@ -2129,8 +2141,8 @@
   "start": "2027-01-09T13:15:00",
   "end": "2027-01-09T14:45:00",
   "location": "Mundare Arena",
-  "home": "Queen City Young Guns",
-  "away": "North Stars Academy Wild",
+  "home": "North Stars Academy Wild",
+  "away": "Capital City Knights",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2141,8 +2153,8 @@
   "start": "2027-01-09T15:00:00",
   "end": "2027-01-09T16:30:00",
   "location": "Mundare Arena",
-  "home": "Stars Hockey Academy",
-  "away": "Gorillas Hockey Academy",
+  "home": "MOB Hockey",
+  "away": "Queen City Young Guns",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2166,7 +2178,7 @@
   "end": "2027-01-09T18:15:00",
   "location": "Mundare Arena",
   "home": "North Stars Academy Wild",
-  "away": "Rebels Hockey Academy",
+  "away": "Gorillas Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2190,7 +2202,7 @@
   "end": "2027-01-10T09:30:00",
   "location": "Penhold Regional Multiplex",
   "home": "Calgary Crusaders",
-  "away": "Aces Hockey Academy",
+  "away": "Northern Hockey Club",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2213,8 +2225,8 @@
   "start": "2027-01-10T09:45:00",
   "end": "2027-01-10T11:15:00",
   "location": "Penhold Regional Multiplex",
-  "home": "Saints Pro Hockey Academy",
-  "away": "Sauce Hockey Academy",
+  "home": "Sauce Hockey Academy",
+  "away": "Aces Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2237,8 +2249,8 @@
   "start": "2027-01-10T11:30:00",
   "end": "2027-01-10T13:00:00",
   "location": "Mundare Arena",
-  "home": "North Stars Academy Wild",
-  "away": "Sask Super Selects",
+  "home": "Sask Super Selects",
+  "away": "Capital City Knights",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2249,7 +2261,7 @@
   "start": "2027-01-10T13:15:00",
   "end": "2027-01-10T14:45:00",
   "location": "Penhold Regional Multiplex",
-  "home": "Sauce Hockey Academy",
+  "home": "Calgary Crusaders",
   "away": "Aces Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2262,7 +2274,7 @@
   "end": "2027-01-10T14:45:00",
   "location": "Mundare Arena",
   "home": "Stars Hockey Academy",
-  "away": "Capital City Knights",
+  "away": "North Stars Academy Wild",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2273,8 +2285,8 @@
   "start": "2027-01-10T15:00:00",
   "end": "2027-01-10T16:30:00",
   "location": "Penhold Regional Multiplex",
-  "home": "Calgary Crusaders",
-  "away": "Northern Hockey Club",
+  "home": "Saints Pro Hockey Academy",
+  "away": "Sauce Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2393,7 +2405,7 @@
   "start": "2027-01-23T08:00:00",
   "end": "2027-01-23T09:30:00",
   "location": "Rockyford Sportsplex",
-  "home": "Stars Hockey Academy",
+  "home": "YYC Jays",
   "away": "Sask Super Selects",
   "final": false,
   "homeScore": null,
@@ -2417,8 +2429,8 @@
   "start": "2027-01-23T09:45:00",
   "end": "2027-01-23T11:15:00",
   "location": "Rockyford Sportsplex",
-  "home": "Queen City Young Guns",
-  "away": "Young Kings Hockey",
+  "home": "Young Kings Hockey",
+  "away": "Gorillas Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2453,8 +2465,8 @@
   "start": "2027-01-23T13:15:00",
   "end": "2027-01-23T14:45:00",
   "location": "Rockyford Sportsplex",
-  "home": "YYC Jays",
-  "away": "Gorillas Hockey Academy",
+  "home": "Queen City Young Guns",
+  "away": "Stars Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2537,8 +2549,8 @@
   "start": "2027-01-23T18:30:00",
   "end": "2027-01-23T20:00:00",
   "location": "Rockyford Sportsplex",
-  "home": "Capital City Knights",
-  "away": "Sauce Hockey Academy",
+  "home": "Sauce Hockey Academy",
+  "away": "Capital City Knights",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2562,7 +2574,7 @@
   "end": "2027-01-24T09:30:00",
   "location": "Rockyford Sportsplex",
   "home": "Sask Super Selects",
-  "away": "Stars Hockey Academy",
+  "away": "Sauce Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2586,7 +2598,7 @@
   "end": "2027-01-24T11:15:00",
   "location": "Rockyford Sportsplex",
   "home": "Queen City Young Guns",
-  "away": "Sauce Hockey Academy",
+  "away": "Calgary Crusaders",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2610,7 +2622,7 @@
   "end": "2027-01-24T13:00:00",
   "location": "Rockyford Sportsplex",
   "home": "Gorillas Hockey Academy",
-  "away": "Young Kings Hockey",
+  "away": "Sauce Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2633,8 +2645,8 @@
   "start": "2027-01-24T15:00:00",
   "end": "2027-01-24T16:30:00",
   "location": "Rockyford Sportsplex",
-  "home": "Spartan Hockey Academy",
-  "away": "Gorillas Hockey Academy",
+  "home": "Gorillas Hockey Academy",
+  "away": "Young Kings Hockey",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2645,8 +2657,8 @@
   "start": "2027-01-24T16:45:00",
   "end": "2027-01-24T18:15:00",
   "location": "Rockyford Sportsplex",
-  "home": "Sauce Hockey Academy",
-  "away": "Calgary Crusaders",
+  "home": "Spartan Hockey Academy",
+  "away": "Stars Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2705,7 +2717,7 @@
   "start": "2027-02-12T15:00:00",
   "end": "2027-02-12T16:30:00",
   "location": "Great Plains Arena 1",
-  "home": "Sauce Hockey Academy",
+  "home": "Young Kings Hockey",
   "away": "Northern Hockey Club",
   "final": false,
   "homeScore": null,
@@ -2717,7 +2729,7 @@
   "start": "2027-02-12T16:45:00",
   "end": "2027-02-12T18:15:00",
   "location": "Great Plains Arena 1",
-  "home": "Young Kings Hockey",
+  "home": "Sauce Hockey Academy",
   "away": "Rebels Hockey Academy",
   "final": false,
   "homeScore": null,
@@ -2730,7 +2742,7 @@
   "end": "2027-02-13T14:00:00",
   "location": "Great Plains Arena 2",
   "home": "Northern Hockey Club",
-  "away": "Young Kings Hockey",
+  "away": "Sauce Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2766,7 +2778,7 @@
   "end": "2027-02-13T19:15:00",
   "location": "Great Plains Arena 2",
   "home": "Rebels Hockey Academy",
-  "away": "Sauce Hockey Academy",
+  "away": "Young Kings Hockey",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2898,7 +2910,7 @@
   "end": "2027-02-20T14:00:00",
   "location": "Mundare Arena",
   "home": "Capital City Knights",
-  "away": "North Stars Academy Wild",
+  "away": "Gorillas Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2909,7 +2921,7 @@
   "start": "2027-02-20T14:15:00",
   "end": "2027-02-20T15:45:00",
   "location": "Mundare Arena",
-  "home": "Gorillas Hockey Academy",
+  "home": "Stars Hockey Academy",
   "away": "MOB Hockey",
   "final": false,
   "homeScore": null,
@@ -2934,7 +2946,7 @@
   "end": "2027-02-20T17:30:00",
   "location": "Mundare Arena",
   "home": "Saints Pro Hockey Academy",
-  "away": "Stars Hockey Academy",
+  "away": "North Stars Academy Wild",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2970,7 +2982,7 @@
   "end": "2027-02-21T09:30:00",
   "location": "Mundare Arena",
   "home": "Capital City Knights",
-  "away": "MOB Hockey",
+  "away": "Saints Pro Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -2981,7 +2993,7 @@
   "start": "2027-02-21T09:30:00",
   "end": "2027-02-21T11:00:00",
   "location": "Brandt Centre",
-  "home": "Queen City Young Guns",
+  "home": "YYC Jays",
   "away": "Calgary Crusaders",
   "final": false,
   "homeScore": null,
@@ -2994,7 +3006,7 @@
   "end": "2027-02-21T11:15:00",
   "location": "Mundare Arena",
   "home": "Stars Hockey Academy",
-  "away": "Saints Pro Hockey Academy",
+  "away": "MOB Hockey",
   "final": false,
   "homeScore": null,
   "awayScore": null
@@ -3005,7 +3017,7 @@
   "start": "2027-02-21T11:15:00",
   "end": "2027-02-21T12:45:00",
   "location": "Brandt Centre",
-  "home": "YYC Jays",
+  "home": "Queen City Young Guns",
   "away": "Sask Super Selects",
   "final": false,
   "homeScore": null,
@@ -3055,18 +3067,6 @@
   "location": "Mundare Arena",
   "home": "North Stars Academy Wild",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
- },
- {
-  "id": "2020449",
-  "gameNumber": 677,
-  "start": "2027-05-01T00:00:00",
-  "end": "2027-05-01T02:00:00",
-  "location": "",
-  "home": "Spartan Hockey Academy",
-  "away": "Stars Hockey Academy",
   "final": false,
   "homeScore": null,
   "awayScore": null
