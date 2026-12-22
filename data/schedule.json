@@ -1099,9 +1099,9 @@
   "location": "Mundare Arena",
   "home": "Rebels Hockey Academy",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 5,
+  "awayScore": 2
  },
  {
   "id": "2020923",
@@ -1147,9 +1147,9 @@
   "location": "Mundare Arena",
   "home": "HC Calgary Bandits",
   "away": "Capital City Knights",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 4
  },
  {
   "id": "2020947",
@@ -1159,9 +1159,9 @@
   "location": "Mundare Arena",
   "home": "Rebels Hockey Academy",
   "away": "Saints Pro Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 7,
+  "awayScore": 4
  },
  {
   "id": "2020949",
@@ -1171,9 +1171,9 @@
   "location": "East Calgary Twin Arena Red",
   "home": "Riggers Hockey Academy",
   "away": "Stars Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 2
  },
  {
   "id": "2020960",
@@ -1183,9 +1183,9 @@
   "location": "Mundare Arena",
   "home": "Capital City Knights",
   "away": "Spartan Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 1,
+  "awayScore": 14
  },
  {
   "id": "2020965",
@@ -1195,9 +1195,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Calgary Crusaders",
   "away": "Riggers Hockey Academy",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 4,
+  "awayScore": 2
  },
  {
   "id": "2020970",
@@ -1207,9 +1207,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "Stars Hockey Academy",
   "away": "Young Kings Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 6,
+  "awayScore": 6
  },
  {
   "id": "2020973",
@@ -1219,9 +1219,9 @@
   "location": "Mundare Arena",
   "home": "HC Calgary Bandits",
   "away": "MOB Hockey",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 7
  },
  {
   "id": "2020982",

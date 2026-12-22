@@ -1063,9 +1063,9 @@
   "location": "East Calgary Twin Arena Blue",
   "home": "O2 Grizzlies",
   "away": "Bow Valley Jr. Bigfoot",
-  "final": false,
-  "homeScore": null,
-  "awayScore": null
+  "final": true,
+  "homeScore": 2,
+  "awayScore": 3
  },
  {
   "id": "2021016",
