@@ -80,11 +80,15 @@
       const thru = S.meta.teamOnlyGames && S.meta.playerStatsThrough
         ? new Date(...S.meta.playerStatsThrough.split('-').map((n, i) => (i === 1 ? n - 1 : +n))).toLocaleDateString('en-CA', { month: 'short', day: 'numeric' }) : null;
       const frozen = thru ? `<div class="note frozen">Player stats are through ${esc(thru)}: the league stopped publishing player names after that. Standings are still current.</div>` : '';
+      const day = (iso) => new Date(...iso.split('-').map((n, i) => (i === 1 ? n - 1 : +n))).toLocaleDateString('en-CA', { month: 'short', day: 'numeric' });
+      const movedText = (t) => `Moved ${t.moved.dir === 'in' ? 'from' : 'to'} ${t.moved.division}`;
+      const moved = (sel ? [byId.get(sel)] : teams).filter((t) => t.moved);
+      const movedNote = moved.length ? `<div class="note">${moved.map((t) => `<b>${esc(short(t.name))}</b> joined ${esc(t.moved.dir === 'in' ? S.meta.division : t.moved.division)} on ${esc(day(t.moved.since))}`).join(' · ')}. Records here count only games played in this division.</div>` : '';
       $app.innerHTML = `${divBar()}
         <div class="ptitle"><div><div class="k">${esc(S.meta.season)} · ${esc(S.meta.league)}</div><h1>${esc(S.meta.division)}</h1>
           <div class="s">${S.meta.gamesPlayed} of ${S.meta.gamesScheduled} games final · tap a team to filter · tap a column to sort</div></div></div>
         <div class="wkbar g-teams" role="group" aria-label="Filter by team">${chips}</div>
-        <div style="margin-bottom:18px"><section class="panel"><div class="ph"><h2 class="gold">${tSel ? esc(short(tSel.name)) : 'Standings'}</h2><span class="meta">${tSel ? `${tSel.rank} of ${teams.length} in division` : `${teams.length} teams`}</span></div><div class="tw"><table id="g-st"></table></div></section></div>
+        <div style="margin-bottom:18px"><section class="panel"><div class="ph"><h2 class="gold">${tSel ? esc(short(tSel.name)) : 'Standings'}</h2><span class="meta">${tSel ? `${tSel.rank} of ${teams.length} in division` : `${teams.length} teams`}</span></div><div class="tw"><table id="g-st"></table></div>${movedNote}</section></div>
         <div style="margin-bottom:18px"><section class="panel"><div class="ph"><h2 class="${tSel ? 'gold' : ''}">Scoring leaders</h2><span class="meta">${skaters.length} players${tSel ? ` · ${esc(short(tSel.name))}` : ''}</span></div><div class="tw"><table id="g-sk"></table></div>${frozen}</section></div>
         <div style="margin-bottom:18px"><section class="panel"><div class="ph"><h2 class="${tSel ? 'gold' : ''}">Goalies</h2><span class="meta">${goalies.length} goalies${tSel ? ` · ${esc(short(tSel.name))}` : ''}</span></div><div class="tw"><table id="g-gl"></table></div>
           <div class="g-dn" id="g-dn" hidden></div>
@@ -92,7 +96,7 @@
           <div class="note">${GOALIE_NOTE}</div></section></div>`;
       table(document.getElementById('g-st'), sel ? [byId.get(sel)] : teams, [
         { key: 'rank', label: '#', cls: 'rkc', val: (t) => t.rank, desc: false },
-        { key: 'name', label: 'Team', cls: 'l', val: (t) => t.name, desc: false, html: (t) => `<span class="tn">${logo(t)}<span class="full">${esc(t.name)}</span><span class="cd">${esc(short(t.name))}</span></span>` },
+        { key: 'name', label: 'Team', cls: 'l', val: (t) => t.name, desc: false, html: (t) => `<span class="tn">${logo(t)}<span class="full">${esc(t.name)}</span><span class="cd">${esc(short(t.name))}</span></span>${t.moved ? `<span class="sub2">${esc(movedText(t))}</span>` : ''}` },
         { key: 'gp', label: 'GP', val: (t) => t.gp },
         { key: 'w', label: 'W', val: (t) => t.w }, { key: 'l', label: 'L', val: (t) => t.l }, { key: 't', label: 'T', cls: 'hm', val: (t) => t.t },
         { key: 'pts', label: 'PTS', val: (t) => t.pts, html: (t) => `<span class="pts">${t.pts}</span>` },

@@ -1,7 +1,8 @@
 // Aggregate data/games/*.json + data/schedule.json into site/data/stats.json.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { config } from './config.mjs';
+import { config, divisions } from './config.mjs';
+import { findMoves } from './moves.mjs';
 import { encryptJson } from './crypto.mjs';
 import { events as eventsConfig, externalLeagues } from './events.config.mjs';
 import { playerLinks } from './identity.config.mjs';
@@ -518,6 +519,13 @@ for (const ev of eventsList) {
     champion: champGame ? (champGame.homeScore > champGame.awayScore ? champGame.home : champGame.away) : null,
     lastFinal: lastFinal?.start || null,
   });
+}
+
+// Gallery divisions: flag teams that changed division mid-season (same team id in both).
+if (!config.primary) for (const d of Object.values(divisions).filter((x) => !x.primary && x.slug !== config.slug)) {
+  const dir = path.resolve(d.dataDir);
+  const theirs = { games: await readDirJson(path.join(dir, 'games')), schedule: (await readJson(path.join(dir, 'schedule.json'))) || [] };
+  for (const [id, m] of findMoves({ games, schedule }, theirs)) if (teams.has(id)) teams.get(id).moved = { ...m, division: d.slug === '2018minor' ? '2018 Minor' : d.divisionName };
 }
 
 // Which dates have which kind of player stats. Confident = official box scores. Inferred = scorers
