@@ -1,0 +1,325 @@
+{
+ "id": "2020696",
+ "dateText": "Friday, December 4, 2026 @ 4:45 p.m.",
+ "rink": "Millet Agriplex Arena",
+ "status": "Final",
+ "home": {
+  "name": "South Sask Academy",
+  "teamId": "402377",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/e513f1eb-1607-430a-80d1-2c55526f29b9_South Sask Academy.png",
+  "score": 8
+ },
+ "away": {
+  "name": "O2 Grizzlies",
+  "teamId": "402366",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/ffa3994f-f1d1-4189-871c-59df5cdd4b1e_O2 Grizzlies.png",
+  "score": 8
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 3,
+   "away": 4
+  },
+  {
+   "label": "2",
+   "home": 5,
+   "away": 2
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 2
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "16:53",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Holding - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "15:36",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "14:23",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "09:37",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "08:56",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "08:08",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "08:02",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "06:38",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "04:38",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "03:24",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "02:35",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "13:49",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "12:41",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "10:37",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "10:16",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Checking to the Head - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "07:35",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "06:33",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "05:17",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "04:27",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:29",
+   "side": "home",
+   "team": "South Sask Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "02:21",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "02:21",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "11:43",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "06:25",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "05:19",
+   "side": "home",
+   "team": "South Sask Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Roughing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "03:30",
+   "side": "away",
+   "team": "O2 Grizzlies",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 8,
+   "away": 9
+  },
+  {
+   "label": "2",
+   "home": 9,
+   "away": 6
+  },
+  {
+   "label": "3",
+   "home": 6,
+   "away": 12
+  }
+ ],
+ "teamOnly": true,
+ "start": "2026-12-04T16:45:00",
+ "gameNumber": 924,
+ "fetchedAt": "2026-12-22T23:51:06.692Z"
+}

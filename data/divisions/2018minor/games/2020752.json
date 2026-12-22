@@ -1,0 +1,225 @@
+{
+ "id": "2020752",
+ "dateText": "Sunday, December 6, 2026 @ 10:30 a.m.",
+ "rink": "Millet Agriplex Arena",
+ "status": "Final",
+ "home": {
+  "name": "Bow Valley Jr. Bigfoot",
+  "teamId": "402374",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/1b4b4baa-a0c9-4191-ac6c-cdca47605653_Bow Valley Jr. Bigfoot.png",
+  "score": 2
+ },
+ "away": {
+  "name": "North Stars Hockey Academy",
+  "teamId": "402364",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/50534b6c-c2f8-47ed-a2b4-6af4afde02a0_North Stars Hockey Academy.png",
+  "score": 7
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 1
+  },
+  {
+   "label": "2",
+   "home": 0,
+   "away": 3
+  },
+  {
+   "label": "3",
+   "home": 1,
+   "away": 3
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "14:04",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "13:34",
+   "side": "home",
+   "team": "Bow Valley Jr. Bigfoot",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "06:33",
+   "side": "home",
+   "team": "Bow Valley Jr. Bigfoot",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "05:26",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "03:45",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "player": null,
+   "minutes": 5,
+   "infraction": "Checking from Behind - Major (5 min) + Game Misc (add GM)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "18:14",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "15:44",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "11:33",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "07:42",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "06:10",
+   "side": "home",
+   "team": "Bow Valley Jr. Bigfoot",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "19:41",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "17:34",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "12:56",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "12:05",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "11:17",
+   "side": "home",
+   "team": "Bow Valley Jr. Bigfoot",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "02:56",
+   "side": "away",
+   "team": "North Stars Hockey Academy",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 12,
+   "away": 16
+  },
+  {
+   "label": "2",
+   "home": 6,
+   "away": 16
+  },
+  {
+   "label": "3",
+   "home": 3,
+   "away": 18
+  }
+ ],
+ "teamOnly": true,
+ "start": "2026-12-06T10:30:00",
+ "gameNumber": 980,
+ "fetchedAt": "2026-12-22T23:51:11.659Z"
+}

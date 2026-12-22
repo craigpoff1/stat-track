@@ -1,0 +1,243 @@
+{
+ "id": "2020689",
+ "dateText": "Sunday, November 29, 2026 @ 4:45 p.m.",
+ "rink": "Viking Carena Complex",
+ "status": "Final",
+ "home": {
+  "name": "Northern Hockey Club",
+  "teamId": "402375",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/502019a5-6690-4385-b873-10405c0c7b14_Northern Hockey Club.png",
+  "score": 9
+ },
+ "away": {
+  "name": "Capital City Knights",
+  "teamId": "402361",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/25a07116-c159-4383-87ed-b29821cb31ce_Capital City Knights.jpg",
+  "score": 2
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 1,
+   "away": 0
+  },
+  {
+   "label": "2",
+   "home": 2,
+   "away": 2
+  },
+  {
+   "label": "3",
+   "home": 6,
+   "away": 0
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "13:16",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "00:56",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "15:12",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "14:00",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "08:15",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:07",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "07:14",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "06:21",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Roughing - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "04:17",
+   "side": "away",
+   "team": "Capital City Knights",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "15:13",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "15:07",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "14:51",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "11:27",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "10:25",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "09:21",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "02:56",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "01:29",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "00:05",
+   "side": "away",
+   "team": "Capital City Knights",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Slashing - Minor (2 min)"
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 8,
+   "away": 8
+  },
+  {
+   "label": "2",
+   "home": 9,
+   "away": 11
+  },
+  {
+   "label": "3",
+   "home": 14,
+   "away": 16
+  }
+ ],
+ "teamOnly": true,
+ "start": "2026-11-29T16:45:00",
+ "gameNumber": 917,
+ "fetchedAt": "2026-12-22T23:50:54.860Z"
+}

@@ -1,0 +1,247 @@
+{
+ "id": "2020883",
+ "dateText": "Friday, December 18, 2026 @ 3:45 p.m.",
+ "rink": "Martensville Recreation Centre",
+ "status": "Final",
+ "home": {
+  "name": "Northern Hockey Club",
+  "teamId": "402375",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/502019a5-6690-4385-b873-10405c0c7b14_Northern Hockey Club.png",
+  "score": 1
+ },
+ "away": {
+  "name": "Sask Super Selects",
+  "teamId": "402372",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/10720e6d-8633-426f-81cb-53d4a6557234_Sask Super Selects.png",
+  "score": 11
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 2
+  },
+  {
+   "label": "2",
+   "home": 1,
+   "away": 5
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 4
+  }
+ ],
+ "events": [
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "14:25",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "1",
+   "time": "11:33",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "08:24",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "06:09",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Checking to the Head - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "18:27",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "18:21",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "17:51",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "08:41",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:12",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "SHG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "03:50",
+   "side": "home",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:09",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "PPG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "02:45",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "01:37",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "13:29",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "10:28",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "08:24",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "07:29",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "02:52",
+   "side": "away",
+   "team": "Sask Super Selects",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 2,
+   "away": 6
+  },
+  {
+   "label": "2",
+   "home": 1,
+   "away": 9
+  },
+  {
+   "label": "3",
+   "home": 7,
+   "away": 10
+  }
+ ],
+ "teamOnly": true,
+ "start": "2026-12-18T15:45:00",
+ "gameNumber": 1111,
+ "fetchedAt": "2026-12-22T23:50:56.955Z"
+}

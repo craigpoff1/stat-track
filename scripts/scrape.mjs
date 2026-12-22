@@ -5,7 +5,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config, scheduleIcsUrl, gameUrl } from './config.mjs';
-import { parseSchedule, parseGame, dropsPlayerDetail } from './parse.mjs';
+import { parseSchedule, parseGame, dropsPlayerDetail, divisionTeams } from './parse.mjs';
 import { inferFromPage } from './recap.mjs';
 
 const DATA = path.resolve(config.dataDir); // per division (DIVISION=<slug>, see config.mjs)
@@ -40,7 +40,8 @@ async function readJson(file) {
 await fs.mkdir(GAMES, { recursive: true });
 
 // Team name -> id from the sheets we already have. HSL pages stopped carrying player links (the only
-// place team ids appeared) in Nov 2026, so team-only pages are matched to a team by its exact name.
+// place team ids appeared) in Nov 2026, so team-only pages are matched to a team by its exact name. A team with no
+// saved sheet in this division is looked up in the page's own division menu (divisionTeams).
 const teamIdByName = {};
 const rosters = {}; // teamId -> Map(playerId -> { playerId, name, number }), from the same sheets
 for (const f of await fs.readdir(GAMES)) {
@@ -70,7 +71,7 @@ for (const g of schedule.filter((g) => g.final)) {
   if (!refetchAll && !stale) continue;
   try {
     const html = await get(gameUrl(g.id));
-    const game = parseGame(html, g.id, { ...config, teamIdByName });
+    const game = parseGame(html, g.id, { ...config, teamIdByName: { ...divisionTeams(html, config.divisionId), ...teamIdByName } });
     // The page must be the game the calendar says it is (teams matched by exact name).
     if (game.home.name !== g.home || game.away.name !== g.away) throw new Error(`page shows ${game.home.name} vs ${game.away.name}, calendar says ${g.home} vs ${g.away}`);
     // A page that isn't the team-only format must still have a box score (catches partial strips).

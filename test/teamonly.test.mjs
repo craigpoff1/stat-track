@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parseGame, dropsPlayerDetail } from '../scripts/parse.mjs';
+import { parseGame, dropsPlayerDetail, divisionTeams } from '../scripts/parse.mjs';
 
 const page = fs.readFileSync(new URL('./fixtures/hsl-teamonly-2020461.html', import.meta.url), 'utf8');
 const full = fs.readFileSync(new URL('./fixtures/game-2019918.html', import.meta.url), 'utf8');
@@ -32,6 +32,16 @@ test('team-only mode needs the name map and is strict about who the teams are', 
   assert.throws(() => parseGame(page, '2020461', { teamIdByName: { 'Stars Hockey Academy': '402384' } }), /missing away teamId/);
   const hollow = page.replace(/<h1[^>]*card-title-table[^>]*>\s*Scoring\s*<\/h1>/, '<h1 class="card-title-table">Renamed</h1>');
   assert.throws(() => parseGame(hollow, '2020461', { teamIdByName: ids }), /no scoring by period/);
+});
+
+test('a team new to the division gets its id from the page menu, for that division only', () => {
+  const major19 = divisionTeams(page, 37783), major18 = divisionTeams(page, 32765);
+  assert.equal(Object.keys(major19).length, 10);
+  assert.equal(major19['Stars Hockey Academy'], '402384');
+  assert.equal(major18['Stars Hockey Academy'], '402360', 'same name, other division, other id');
+  assert.deepEqual(divisionTeams(page, 1), {});
+  const g = parseGame(page, '2020461', { teamIdByName: major19 });
+  assert.deepEqual([g.home.teamId, g.away.teamId], ['402384', '402392']);
 });
 
 test('a full sheet ignores the name map and keeps its box score', () => {

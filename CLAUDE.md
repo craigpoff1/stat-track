@@ -45,6 +45,9 @@ overview; this file is the working knowledge: conventions, decisions, and traps.
 - `scripts/config.mjs` has `divisions`; `DIVISION=2018 node scripts/scrape.mjs|build.mjs` uses
   `data/divisions/2018/` → `site/2018/data/`; `DIVISION=2018minor` uses `data/divisions/2018minor/` →
   `site/2018/data/minor/`. Minor's 55-minute game length is assumed (same as Major) — confirm from goalie notes. Secondary divisions skip tournaments/identity.
+- Four teams swapped divisions mid-season (late Nov 2026, ids unchanged): YYC Jays + Northern Hockey Club Minor → Major, North Stars
+  Hockey Academy + O2 Grizzlies Major → Minor. `divisionTeams()` reads new teams' ids from the page menu. Each division's table counts
+  only games played in that division, so these four appear in both with partial records.
 - Same `SITE_PASSWORD` + salt, so the key a device saved on the main site decrypts it; no own gate
   (locked visitors are sent to the main site). CI steps for 2018 are non-fatal by design.
 

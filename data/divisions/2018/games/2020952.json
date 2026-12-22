@@ -1,0 +1,285 @@
+{
+ "id": "2020952",
+ "dateText": "Sunday, December 20, 2026 @ 8:45 a.m.",
+ "rink": "Martensville Recreation Centre",
+ "status": "Final",
+ "home": {
+  "name": "Queen City Young Guns",
+  "teamId": "402370",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/0daab77a-f942-4905-8755-9614e8a94401_Queen City Young Guns.png",
+  "score": 4
+ },
+ "away": {
+  "name": "Northern Hockey Club",
+  "teamId": "402375",
+  "logo": "https://cloud3.rampinteractive.com/hsleague/images/team-logos/502019a5-6690-4385-b873-10405c0c7b14_Northern Hockey Club.png",
+  "score": 6
+ },
+ "periods": [
+  {
+   "label": "1",
+   "home": 0,
+   "away": 0
+  },
+  {
+   "label": "2",
+   "home": 4,
+   "away": 3
+  },
+  {
+   "label": "3",
+   "home": 0,
+   "away": 3
+  }
+ ],
+ "events": [
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "13:11",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "05:14",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "1",
+   "time": "01:37",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "20:00",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "17:33",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "16:04",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "15:24",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Roughing - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "15:24",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Roughing - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "12:46",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Hooking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "10:29",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "09:03",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "08:21",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "2",
+   "time": "05:57",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "05:14",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "SHG"
+   ]
+  },
+  {
+   "type": "goal",
+   "period": "2",
+   "time": "03:33",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "18:51",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "17:38",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Cross-Checking - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "17:13",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": [
+    "GWG"
+   ]
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "16:48",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Body Checking - Minor (2 min) - NOT 2014s"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "15:24",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Interference - Minor (2 min)"
+  },
+  {
+   "type": "penalty",
+   "period": "3",
+   "time": "13:56",
+   "side": "home",
+   "team": "Queen City Young Guns",
+   "player": null,
+   "minutes": 2,
+   "infraction": "Tripping - Minor (2 min)"
+  },
+  {
+   "type": "goal",
+   "period": "3",
+   "time": "00:23",
+   "side": "away",
+   "team": "Northern Hockey Club",
+   "scorer": null,
+   "assists": [],
+   "tags": []
+  }
+ ],
+ "skaters": [],
+ "goalies": [],
+ "warnings": [],
+ "shotsByPeriod": [
+  {
+   "label": "1",
+   "home": 13,
+   "away": 3
+  },
+  {
+   "label": "2",
+   "home": 20,
+   "away": 10
+  },
+  {
+   "label": "3",
+   "home": 18,
+   "away": 11
+  }
+ ],
+ "teamOnly": true,
+ "start": "2026-12-20T08:45:00",
+ "gameNumber": 1180,
+ "fetchedAt": "2026-12-22T23:51:02.865Z"
+}

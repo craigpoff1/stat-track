@@ -72,6 +72,18 @@ function parseCardPlayer(s) {
   return { number: m?.[1] ?? null, name: clean(m?.[2] ?? s) };
 }
 
+// { "Team name": "teamId" } for one division, from the menu on every league page. Teams can change
+// division mid-season (four did in 2018, Nov 2026) and then have no saved sheet in the new one.
+export function divisionTeams(html, divisionId) {
+  const $ = cheerio.load(html), out = {};
+  $('a[href*="/team/"]').each((_, a) => {
+    const m = ($(a).attr('href') || '').match(/^\/team\/\d+\/\d+\/(\d+)\/(\d+)\/masterschedule$/);
+    const name = clean($(a).text());
+    if (m && m[1] === String(divisionId) && name) out[name] = m[2];
+  });
+  return out;
+}
+
 function headerCells($, table) {
   return $(table).find('thead th').map((_, th) => clean($(th).text())).get();
 }
